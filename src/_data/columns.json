@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-12-03",
+    "slug": "2026-12-03",
+    "kind": "group",
+    "topic": "BTS",
+    "groups": [
+      "BTS"
+    ],
+    "region": "kr",
+    "title": "BTS VのSNS投稿が引き起こした議論",
+    "dek": "BTSのVがInstagramに投稿した写真が、BLACKPINKのLisaとの関連で話題になっている。これが示すポップカルチャーの動向を考察する。",
+    "body_md": "BTSのメンバーであるVが最近のInstagram投稿で波紋を呼んでいる。彼はバンコクでの食事の様子を投稿し、その中でタイの挨拶「Sawadikap」をキャプションに添えた[2]。この投稿がBLACKPINKのLisaのヒットシングル「Sawadika」と関連付けられ、ネット上で議論を巻き起こした。特に、投稿がすぐに削除されたことがさらなる憶測を呼び、ファンの間での関心が高まっている[2]。  \n\nこの出来事は、BTSが現在行っている『ARIRANG』ワールドツアーの一環としてバンコクを訪れている中で起きた[3]。BTSはSpotifyの2026年のグローバルランキングでも上位にランクインしており、その影響力は依然として強い[3]。このような背景がある中で、Vの投稿が注目を集めるのは当然のことと言える。  \n\nこの出来事の背景には、K-POP界におけるアイドル同士の関係性や、ファンの間での噂がある。BTSとBLACKPINKは共に世界的な人気を誇るグループであり、メンバー間の交流や関連性がファンの興味を引くのは自然な流れだろう。特に、SNSを通じての情報発信がファンとの距離を縮める一方で、誤解や憶測を生む可能性もある。  \n\nこのような状況を考えると、Vの投稿は単なる偶然である可能性が高いが、ファンの間での関心を引くことは避けられないだろう。K-POPのアイドルたちがSNSを通じてどのようにファンとコミュニケーションをとるかは、今後も注目されるテーマである。",
+    "sources": [
+      {
+        "n": 2,
+        "title": "BTS V’s Social Media Post Connected To BLACKPINK, Removed Swiftly",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/bts-v-social-media-post-connected-blackpink-removed-swiftly/"
+      },
+      {
+        "n": 3,
+        "title": "BTS Makes Spotify Wrapped’s 2026 Global Lists Of Top 10 Songs, Artists, And Albums",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1893171wpp/bts-makes-spotify-wrappeds-2026-global-lists-of-top-10-songs-artists-and-albums"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-03T07:41:41.997Z"
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "2026-12-03-2",
+    "kind": "group",
+    "topic": "TWICE",
+    "groups": [
+      "TWICE"
+    ],
+    "region": "kr",
+    "title": "TWICEの多様な活動が示す新たな方向性",
+    "dek": "TWICEのメンバーが多様な活動を展開中だ。個々の活動がグループ全体に与える影響を考察する。",
+    "body_md": "本日、TWICEのダヒョンが新たな料理バラエティ番組『Pocha Rhapsody in Singapore』に出演することが発表された。この番組は韓国とシンガポールのストリートフードと文化を紹介する内容で、他の出演者にはStray Kidsのリノやチュ・ヨンウが名を連ねている[1]。また、サナは福岡での自然体なオフショットをInstagramに投稿し、ファンから大きな反響を呼んでいる。彼女は福岡での何気ない日常を切り取った写真を公開し、その中にはアンパンマンのタイルや本屋での自撮りなどが含まれている[2]。\n\nこれまでの経緯を振り返ると、TWICEのメンバーは個々の活動を通じて多様な魅力を発信してきた。ジヒョは最近の『Waterbomb』ステージについて「人生で最も精神的にも身体的にも圧倒された経験」と語り、ソロでのパフォーマンスの難しさを明かした[3]。また、モモの健康的なビジュアルがオンラインで話題となり、多くの人々が彼女の体型を称賛している[4]。これらの活動は、TWICEが単なるアイドルグループに留まらず、メンバーそれぞれが個性を発揮する場を広げていることを示している。\n\nコラムニストとしての見立てでは、これらの個々の活動がTWICE全体に新たな価値をもたらしていると見るのが自然だろう。ダヒョンの料理番組出演やサナの福岡でのオフショットは、彼女たちがファンとの距離を縮めるための重要な手段となっている。ジヒョのソロステージの挑戦も、彼女のプロフェッショナルな姿勢を示すものであり、ファンにとっては新たな魅力の発見となったに違いない。\n\n結びとして、TWICEのメンバーがそれぞれの活動を通じて新たな魅力を発信することは、グループ全体のブランド価値を高めることに繋がる。個々の活動が相乗効果を生み、TWICEというグループの多様性と深みを増している。このような動向は、今後のK-POPシーンにおいても重要な指標となるだろう。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "TWICE’s Dahyun, Stray Kids’ Lee Know, And Choo Young Woo Join Chef Choi Kang Rok For New Cooking Variety Show",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1893363wpp/twices-dahyun-stray-kids-lee-know-and-choo-young-woo-join-chef-choi-kang-rok-for-new-cooking-variety-show"
+      },
+      {
+        "n": 2,
+        "title": "TWICEサナが福岡の街を歩く自然体ショット公開！アンパンマンのタイル前や本屋での姿に「そのへんじゃん！」「新たな聖地誕生だ」の声",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000930662/"
+      },
+      {
+        "n": 3,
+        "title": "“Most Overwhelming Experience Of My Life” — TWICE’s Jihyo Surprises With Her Feelings On Waterbomb Performance",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/twice-jihyo-surprises-feelings-waterbomb-performance/"
+      },
+      {
+        "n": 4,
+        "title": "TWICE’s Momo Voluptuous Figure Sparks Massive Response",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/twice-momo-thighs-gain-attention/"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-03T07:41:50.915Z"
+  },
+  {
     "date": "2026-12-01",
     "slug": "2026-12-01",
     "kind": "group",
@@ -4602,99 +4672,5 @@
     ],
     "model": "openai:gpt-4o",
     "generated_at": "2026-09-27T12:10:35.392Z"
-  },
-  {
-    "date": "2026-09-26",
-    "slug": "2026-09-26",
-    "kind": "group",
-    "topic": "ATEEZ",
-    "groups": [
-      "ATEEZ"
-    ],
-    "region": "kr",
-    "title": "ATEEZのサン、デート疑惑を否定",
-    "dek": "ATEEZのサンがイタリアでのデート疑惑に対し、本人と所属事務所が否定した。背景にはファッションウィーク参加がある。",
-    "body_md": "本日、ATEEZのメンバーであるサンが、イタリアでのデート疑惑を否定した。先日、ミラノファッションウィークでのイベントに出席していたサンが、見知らぬ女性と共に歩いている動画がSNSで拡散され、デート疑惑が浮上した[1][2]。これに対し、サンはファン向けのコミュニケーションプラットフォームFrommで「デートの噂は事実ではない」と明言し、所属事務所のKQエンターテインメントも「その女性はミラノのブランドの代表であり、必要なアイテムを購入しに行く途中だった」と説明した[2]。\n\nこの出来事の背景には、ATEEZが国際的な人気を博していることがある。サンはDolce&Gabbanaのグローバルアンバサダーとしてミラノファッションウィークに参加しており、ファッション業界でも注目を集めている[1][2]。また、ATEEZは最近のカムバックで国内外での人気が急上昇しており、音楽番組での連続受賞や、ビルボードのワールドアルバムチャートでの上位ランクインも果たしている[3][4][5]。\n\nこのような背景から、サンの個人的な動向が注目されるのは自然な流れであると言える。しかし、今回のようなデート疑惑が浮上するのは、ファンの関心が高まっていることの裏返しとも言えるだろう。サン自身も「人々が自分を追いかけてくることに驚いている」と述べており、ファンとの距離感についての考えを示している[1]。\n\n結論として、今回のデート疑惑は誤解に基づくものであり、サンとATEEZの人気の高さが引き起こした現象であると見るのが自然だろう。今後も彼らの活動に注目が集まる中、こうした誤解を避けるためのコミュニケーションが一層重要になるだろう。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "ATEEZ’s San Personally Addresses Viral Dating Rumor With Mystery Woman",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/ateezs-san-personally-addresses-viral-dating-rumor-mystery-woman/"
-      },
-      {
-        "n": 2,
-        "title": "ATEEZ’s San Shuts Down Dating Rumors",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1873250wpp/ateezs-san-shuts-down-dating-rumors"
-      },
-      {
-        "n": 3,
-        "title": "ATEEZ Member Breaks Hearts With Painful Confession About Being Less Popular In The Group",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/ateez-member-painful-confession-less-popular-group/"
-      },
-      {
-        "n": 4,
-        "title": "Stray Kids, ENHYPEN, MONSTA X, EVAN, CORTIS, BTS, ATEEZ, LE SSERAFIM, And More Sweep Top Spots On Billboard World Albums Chart",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1871954wpp/stray-kids-enhypen-monsta-x-evan-cortis-bts-ateez-le-sserafim-and-more-sweep-top-spots-on-billboard-world-albums-chart"
-      },
-      {
-        "n": 5,
-        "title": "Watch: ATEEZ Snags 7th Win For “BAD” On “Inkigayo”; Performances By LE SSERAFIM, &TEAM, And More",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1871962wpp/watch-ateez-snags-7th-win-for-bad-on-inkigayo-performances-by-le-sserafim-team-and-more"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-09-26T11:31:43.901Z"
-  },
-  {
-    "date": "2026-09-25",
-    "slug": "2026-09-25",
-    "kind": "group",
-    "topic": "BTS",
-    "groups": [
-      "BTS"
-    ],
-    "region": "kr",
-    "title": "BTSの最新動向とその背景",
-    "dek": "BTSのメンバーが最近注目を集めている。Vの過去の動画やJungkookのビジュアルに関する議論が話題だ。",
-    "body_md": "本日、BTSのメンバーであるVとJungkookがそれぞれ異なる理由で注目を集めている。Vは、過去に撮影された動画が再び話題となり、彼のユーモラスな一面がネット上で大きな反響を呼んでいる。この動画では、Vがグループの活動中に学校での罰のように壁の前で手を上げて膝をつくことを提案し、その真剣な態度が「キンキー」だと冗談交じりに指摘されている[1]。一方、Jungkookは日本でのイベントに参加した際の写真がネットで議論を呼んでいる。彼の未編集の写真が公開されると、年齢を感じさせるビジュアルだと批判されたが、ファンはすぐに彼の魅力を擁護した[2][6]。この写真は後に削除され、HYBEが削除を指示したのではないかとの憶測が広がっている[2]。  \n\nこれまでのBTSの活動を振り返ると、彼らは常にメディアやファンの注目を浴び続けてきた。最近では、Jungkookが日本でのイベントに参加し、ファンの熱狂的な歓迎を受けたことが報じられている[7]。また、Vはプライベートな写真を公開し、ファンとの親密な交流を続けている[4]。このような活動は、彼らの人気がいまだ衰えないことを示している。  \n\nコラムニストとしての見立てとして、BTSのメンバーが個々の活動を通じて多様な魅力を発信し続けることは、グループ全体のブランド価値を高める戦略の一環と見るのが自然だろう。Vのユーモラスな一面やJungkookのビジュアルに関する議論は、彼らの人間味を感じさせ、ファンとの距離を縮める要素となっている。  \n\n結びとして、BTSはその多様な活動を通じて、常に新しい話題を提供し続けている。彼らの動向は、今後も多くのファンやメディアの注目を集め続けるだろう。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "Viral Video Of BTS V’s “Kinky” Side Sparks Major Reactions",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/bts-v-kinky-side-going-viral/"
-      },
-      {
-        "n": 2,
-        "title": "Media Outlet Deletes Photo Of BTS’s Jungkook After Extreme Criticism For Visuals",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/media-outlet-deletes-photo-btss-jungkook-after-extreme-criticism-visuals/"
-      },
-      {
-        "n": 4,
-        "title": "BTS Vとスタッフの密着プリクラに「羨ましい」の声続出！パク・ヒョンシクとのゴルフ姿などプライベートショットを多数公開",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000887839/"
-      },
-      {
-        "n": 6,
-        "title": "BTS’s Jungkook “Aging” Visuals Hit With Criticism In Unedited Photos",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/bts-jungkook-aging-visuals-hit-criticism-in-unedited-photos/"
-      },
-      {
-        "n": 7,
-        "title": "BTS・Jung Kook出没で銀座大フィーバー 約600万円腕時計装着し登場 黄色い歓声ににっこり",
-        "source": "日刊スポーツ 芸能",
-        "url": "https://www.nikkansports.com/entertainment/news/202609240001496.html"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-09-25T11:57:18.877Z"
   }
 ]
