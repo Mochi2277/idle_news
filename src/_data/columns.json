@@ -1,5 +1,99 @@
 [
   {
+    "date": "2026-12-07",
+    "slug": "2026-12-07",
+    "kind": "group",
+    "topic": "BIGBANG",
+    "groups": [
+      "BIGBANG"
+    ],
+    "region": "jp",
+    "title": "BIGBANG、20周年ツアーで日本ファンと再会",
+    "dek": "BIGBANGはデビュー20周年を迎え、日本ドームツアーを展開中である。新曲を携えたステージが注目を集めている。",
+    "body_md": "BIGBANGがデビュー20周年を迎え、約9年ぶりとなる日本ドームツアーを開催している[1]。彼らの日本公演は『BIGBANG 2026-2027 WORLD TOUR < XX : COSMOS > IN JAPAN』と銘打たれ、京セラドーム大阪からスタートした[5]。この場所は、彼らが2012年に日本初のドーム公演を行った思い出深い地であり、2017年の『LAST DANCE』ツアーのフィナーレを飾った場所でもある[5]。12月5日と6日にはバンテリンドーム ナゴヤでの公演が行われ、今後は東京、福岡へと続く予定である[1]。\n\n今年、BIGBANGはデビュー記念日の8月19日に新曲「BiiiG」を発表し、さらに11月20日にはデジタルシングル「GiiiRIP」をサプライズ配信した[1]。この「GiiiRIP」は音楽番組『Show Champion』で初の1位を獲得し、ファンの間で大きな話題となっている[4]。これらの新曲は、20周年という節目における彼らの新たな挑戦と位置づけられる。\n\n一方で、元メンバーであるスンリに関するニュースも注目を集めている。スンリは最近のインタビューで、彼の妻が注目されることへの不満を表明したが、世間の反応は冷ややかである[2]。彼の妻の写真がネット上で話題となり、プライバシーに関する議論が巻き起こっている[6][7]。このような個人的な問題が、かつてのグループのイメージに影響を与える可能性もある。\n\nBIGBANGの20周年ツアーは、彼らの音楽キャリアの新たな章を開くものであり、日本のファンにとっても待望の再会の場である。彼らのステージは、過去の栄光を振り返るだけでなく、未来への期待をも抱かせるものだと見るのが自然だろう。今後の公演がどのように展開されるか、ファンの期待は高まるばかりである。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "BIGBANG、EXILE、Snow Man、YOASOBI、めいちゃん……全国5つのドームを彩る、それぞれの2026年",
+        "source": "Real Sound 音楽",
+        "url": "https://realsound.jp/2026/12/post-2603566.html"
+      },
+      {
+        "n": 2,
+        "title": "“Pity The Child To Be Born” — Seungri Faces Public Outrage Following Recent Interview",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/seungri-faces-public-outrage-following-recent-interview/"
+      },
+      {
+        "n": 4,
+        "title": "Watch: BIGBANG Takes 1st Win For “GiiiRIP” On “Show Champion”; Performances By AMPERS&ONE, KIIRAS, And More",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1893136wpp/watch-rescene-takes-2nd-win-for-with-on-show-champion-performances-by-p1harmony-xlov-and-more-2"
+      },
+      {
+        "n": 5,
+        "title": "【ライブレポート】BIGBANG、約9年ぶりの日本ドームツアー開幕！「20周年という美しい瞬間を迎えることができました」",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/report/0000928926/"
+      },
+      {
+        "n": 6,
+        "title": "Alleged Photo Of Seungri’s Pregnant Wife Sparks Buzz",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/alleged-photo-seungri-pregnant-wife-sparks-buzz/"
+      },
+      {
+        "n": 7,
+        "title": "BIGBANG’s Former Member Seungri’s Wife, Believed to Be in Her 20s, Allegedly Reveals Her Face in Viral Pregnancy Photo",
+        "source": "KBIZoom",
+        "url": "https://kbizoom.com/seungri-wife-pregnancy-photos-ultrasound-image-go-viral/"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-06T15:45:47.148Z"
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "2026-12-07-2",
+    "kind": "group",
+    "topic": "ILLIT",
+    "groups": [
+      "ILLIT"
+    ],
+    "region": "kr",
+    "title": "ILLIT、音楽番組での快進撃とその背景",
+    "dek": "ILLITが『Inkigayo』で6度目の勝利を達成し、彼らの勢いが止まらない。背景にはアルバムの成功やTikTokでの人気がある。",
+    "body_md": "ILLITが『Inkigayo』で「You’re Under Arrest」で6度目の勝利を収めた[1]。この曲は、MBCの『Music Core』でも5度目の勝利を果たしており[4]、彼らの人気が音楽番組での結果に如実に表れている。さらに、ILLITの最新ミニアルバム『BREAK EVEN』はBillboard 200で4週間チャートインを果たし、彼らにとって初の快挙となった[2]。これらの成果は、ILLITの音楽的な影響力が国内外で広がっていることを示している。\n\nILLITの成功の背景には、TikTokでの人気も見逃せない。彼らはTikTokの年末グローバルリストに名を連ねており、プラットフォーム上での影響力が大きいことが分かる[3]。このようなSNSでの存在感が、彼らの音楽の広がりを後押ししているのは間違いないだろう。\n\nコラムニストとして見ると、ILLITの成功は単なる一過性のものではなく、彼らの戦略的な活動の結果と位置づけられる。音楽番組での勝利やアルバムのチャートインは、ファンベースの拡大とともに、彼らのブランド力を強化している。特に、TikTokでの人気は若年層へのリーチを強化し、彼らの音楽が新たなファン層に浸透していることを示している。\n\n結びとして、ILLITの今後の活動に注目が集まる。彼らの音楽的な成功は、K-POPシーンにおける新たな潮流を生む可能性を秘めており、これからの展開に期待が高まる。彼らが次にどのようなステージを用意するのか、ファンは目を離せないだろう。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "Watch: ILLIT Snags 6th Win For “You’re Under Arrest” On “Inkigayo”; Performances By EXO-KASE, ENHYPEN, And More",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1894297wpp/watch-illit-snags-6th-win-for-youre-under-arrest-on-inkigayo-performances-by-exo-kase-enhypen-and-more"
+      },
+      {
+        "n": 2,
+        "title": "ILLIT’s “BREAK EVEN” Becomes Their 1st Album To Chart For 4 Weeks On Billboard 200",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1894149wpp/illits-break-even-becomes-their-1st-album-to-chart-for-4-weeks-on-billboard-200"
+      },
+      {
+        "n": 3,
+        "title": "CORTIS, KATSEYE, And ILLIT Make TikTok’s Year-End Global Lists Of Top Artists And Songs Of 2026",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1894132wpp/cortis-katseye-and-illit-make-tiktoks-year-end-global-lists-of-top-artists-and-songs-of-2026"
+      },
+      {
+        "n": 4,
+        "title": "Watch: ILLIT Takes 5th Win For “You’re Under Arrest” On “Music Core”; Performances By EXO-KASE, Mark Lee, ENHYPEN, And More",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1894108wpp/watch-illit-takes-5th-win-for-youre-under-arrest-on-music-core-performances-by-exo-kase-mark-lee-enhypen-and-more"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-06T15:45:50.908Z"
+  },
+  {
     "date": "2026-12-06",
     "slug": "2026-12-06",
     "kind": "group",
@@ -4602,69 +4696,5 @@
     ],
     "model": "openai:gpt-4o",
     "generated_at": "2026-09-30T12:43:46.776Z"
-  },
-  {
-    "date": "2026-09-29",
-    "slug": "2026-09-29",
-    "kind": "group",
-    "topic": "Snow Man",
-    "groups": [
-      "Snow Man"
-    ],
-    "region": "jp",
-    "title": "Snow Manの新たな挑戦とその意義",
-    "dek": "Snow Manが国内外で多彩な活動を展開している。彼らの最新の動きとその背景を探る。",
-    "body_md": "本日、Snow Manの公式SNSが更新され、ラウールと阿部亮平が“ツイストダンス”を披露する動画が公開された。動画では、ラウールが白のライダースジャケットに黒のパンツを合わせ、リーゼント風ヘアとサングラスで「グッタイム」の楽曲に合わせて踊り出す姿が印象的である。阿部は最初、ラウールの誘いを断るが、サングラスをかけると一転してノリノリで踊り始める様子がファンの間で話題となった[1]。\n\n一方、Snow Manはヨーロッパのファッションショーにも参列し、国際的な舞台でも存在感を示している。岩本照はドルチェ＆ガッバーナのジャパンアンバサダーとしてミラノのショーに参加し、目黒蓮や向井康二、渡辺翔太もそれぞれ異なるブランドのアンバサダーとして活躍している[2]。このような国際的な活動は、Snow Manが国内だけでなく、海外市場にも積極的に進出しようとしていることを示している。\n\nこれらの活動は、Snow Manの多様性と適応力を示すものである。彼らは音楽だけでなく、ファッションや広告など様々な分野での活動を通じて、ファン層を広げている。特に、阿部亮平が出演する「リプトン 抹茶入り緑茶」の新TVCMは、和の世界観を取り入れたもので、彼の知的で爽やかなイメージを活かした内容となっている[5]。このような活動は、彼らのブランド価値を高めると同時に、ファンに新たな魅力を提供している。\n\nこのように、Snow Manは国内外での活動を通じて、エンターテインメントの枠を超えた存在感を示している。彼らの多様な活動は、ファンにとっても新たな発見の場となり、今後の展開に期待が寄せられる。彼らの挑戦は、アイドルグループとしての新たな可能性を示すものであり、今後も目が離せない存在である。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "阿部亮平がラウールの誘いを断るも…サングラスをかけて一転ノリノリで“ツイストダンス”！「新旧末っ子ペアじゃん」「なにこれかわいい」「ふたりとも脚が長すぎるのよ」「振り幅すごい」と反響",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000890289/"
-      },
-      {
-        "n": 2,
-        "title": "Snow Manがヨーロッパでも大活躍！目黒蓮・岩本照・渡辺翔太・向井康二がミラノやロンドンの2027SSショーへ参列した姿をブランド公式が続々公開",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000890027/"
-      },
-      {
-        "n": 5,
-        "title": "Snow Man阿部亮平出演「リプトン 抹茶入り緑茶」新TVCM、メイキング＆インタビュー映像公開！阿部が“和の装い”で抹茶香る一杯をお届け",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000889601/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-09-29T13:01:24.719Z"
-  },
-  {
-    "date": "2026-09-29",
-    "slug": "2026-09-29-2",
-    "kind": "group",
-    "topic": "Mrs. GREEN APPLE",
-    "groups": [
-      "Mrs. GREEN APPLE"
-    ],
-    "region": "jp",
-    "title": "Mrs. GREEN APPLE、新アルバム『POPS』の魅力",
-    "dek": "Mrs. GREEN APPLEが新アルバム『POPS』のトレーラーを公開。アルバムの二律背反の魅力を探る。",
-    "body_md": "Mrs. GREEN APPLEが、約3年ぶりとなるオリジナルフルアルバム『POPS』のトレーラー映像を公開した。『POPS』は全16曲で構成され、既発表曲と新曲を織り交ぜた内容である。今回公開されたトレーラーは、“HOPE”と“VOID”という2つの異なる視点から同じ楽曲の異なる側面を映し出すもので、アルバム全体に宿る「大衆性」と「芸術性」という二律背反を象徴するものだ[1]。\n\nこのアルバムリリースに合わせて、Mrs. GREEN APPLEはYouTubeとのスペシャルなコラボレーションを展開している。公式チャンネルのシークバーが“青りんご”仕様に変更され、世界6ヵ国7都市で屋外広告が展開されるなど、国際的なプロモーションが行われている[2]。これにより、Mrs. GREEN APPLEの音楽が日本国内にとどまらず、世界各地へと広がる可能性が高まっている。\n\nMrs. GREEN APPLEの新アルバム『POPS』は、単なる音楽作品にとどまらず、視覚的な演出や国際的なプロモーションを通じて、より広範な文化的影響を与えることを目指していると見て取れる。特に、アルバムに込められた「希望」と「虚無」の対比は、現代社会における人々の感情の多様性を反映しているように思われる。これにより、アルバムは聴く者に深い感慨を与えるだろう。\n\nまた、アルバムリリース当日には、YouTubeでの生配信が予定されており、メンバー自らがアルバムに込めた思いや制作エピソードを語ることで、ファンとの距離を縮める試みがなされる[1]。こうした取り組みは、アーティストとファンの関係性をより深めるものであり、今後の音楽業界における新たなスタンダードとなる可能性がある。\n\nMrs. GREEN APPLEの『POPS』は、音楽そのものの魅力に加え、プロモーション戦略やファンとのインタラクションを通じて、より多くの人々にその魅力を伝えることに成功していると位置づけられる。今後の活動にも注目が集まる。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "Mrs. GREEN APPLEアルバム『POPS』全16曲に宿る“二律背反”を映し出すトレーラー2本公開",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000890165/"
-      },
-      {
-        "n": 2,
-        "title": "Mrs. GREEN APPLE、日本人アーティスト初の快挙！YouTubeのシークバーが“青りんご”仕様に",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000889872/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-09-29T13:01:32.259Z"
   }
 ]
