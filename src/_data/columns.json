@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-08",
+    "slug": "2026-12-08",
+    "kind": "group",
+    "topic": "BTS",
+    "groups": [
+      "BTS"
+    ],
+    "region": "jp",
+    "title": "BTS、AAA2026で受賞ならずもファンの熱狂続く",
+    "dek": "BTSがアジアアーティストアワード2026で受賞を逃したが、ファンの熱狂は冷めない。ワールドツアーの成功とメンバーの個性が光る。",
+    "body_md": "BTSがアジアアーティストアワード（AAA）2026で受賞を逃したことが話題となっている。今年のAAAは台湾の高雄で開催され、TXTやATEEZ、NMIXXなどが主要な賞を受賞したが、BTSはその中に含まれなかった[1]。この結果に対し、一部のファンからは「パーティーのように賞が配られている」との批判も上がっている[1]。しかし、BTSの人気は依然として高く、特にワールドツアー『BTS WORLD TOUR ‘ARIRANG’』の成功がそれを裏付けている。タイ・バンコクでの公演を終えたばかりのBTSは、空港での姿がファンの間で話題となり、メンバーそれぞれの個性が光るコーディネートが注目を集めた[2]。  \n  \nBTSは、最近のワールドツアーでのパフォーマンスを通じて、その存在感を再び証明している。バンコク公演では、メンバーがそれぞれの個性を発揮し、ファンとの距離を縮める様子が見られた[2]。特にジミンのオレンジヘアやジョングクのフーディ姿など、メンバーのスタイルがSNSで大きな反響を呼んでいる[3][2]。また、BLACKPINKのリサがBTSの公演を訪れたことも、ファンの間で話題となり、K-POP界の垣根を越えた交流が注目された[6]。  \n  \nBTSがAAAで受賞を逃したことは一部のファンにとって残念なニュースかもしれないが、彼らの活動は依然として多くの支持を集めている。Billboardのワールドアルバムチャートでも上位にランクインしており[5]、その音楽的な影響力は健在だ。今後もBTSは、音楽だけでなくそのパフォーマンスやファッションを通じて、ファンを魅了し続けるだろう。AAAでの結果は一時的なものに過ぎず、彼らの長期的な成功に影響を与えるものではないと見るのが自然だろう。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "AAA 2026: BTS and CORTIS Snubbed in Controversial Results as Awards Seem to Be Handed Out Like Party Favors",
+        "source": "KBIZoom",
+        "url": "https://kbizoom.com/aaa-2026-controversy-bts-cortis-ateez-itzy-daesang-winners/"
+      },
+      {
+        "n": 2,
+        "title": "BTSが7人揃ってタイから帰国！肩を寄せて手を振るジョングク＆ジンや小走りするジミンの姿に「一緒にいるとはしゃいじゃう感じが最高」の声",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000932994/"
+      },
+      {
+        "n": 3,
+        "title": "BTSジミンがサラストオレンジヘアの最新セルフィー公開！ブルーのシャツを纏う姿に「破壊力ありすぎ」「非現実的なビジュアル」",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000933183/"
+      },
+      {
+        "n": 5,
+        "title": "TXT, ATEEZ, Stray Kids, ILLIT, CORTIS, ENHYPEN, P1Harmony, BTS, LNGSHOT, And NewJeans Sweep Top Spots On Billboard World Albums Chart",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1894322wpp/txt-ateez-stray-kids-illit-cortis-enhypen-p1harmony-bts-lngshot-and-newjeans-sweep-top-spots-on-billboard-world-albums-chart"
+      },
+      {
+        "n": 6,
+        "title": "BLACKPINK’s Lisa Gets Spotted At BTS’s Concert",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/blackpink-lisa-gets-spotted-bts-concert/"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-07T19:50:11.277Z"
+  },
+  {
+    "date": "2026-12-08",
+    "slug": "2026-12-08-2",
+    "kind": "group",
+    "topic": "Stray Kids",
+    "groups": [
+      "Stray Kids"
+    ],
+    "region": "kr",
+    "title": "Stray Kidsのヒョンジン、ディオールイベントに登場",
+    "dek": "Stray Kidsのヒョンジンが東京で開催されたディオールのポップアップイベントに登場し、注目を集めた。彼の発言や今後のプロジェクトについても話題となっている。",
+    "body_md": "Stray Kidsのヒョンジンが、東京・表参道ヒルズで開催されたディオールの期間限定ポップアップイベント『ディオール スウィート アトリエ オブ ドリームズ』のオープニングセレモニーに登場した[1]。彼は光沢のあるブラックベロアのスーツに「ディオール メダリオン」のブローチをつけ、ディオール ホリデー ツリーのライトアップを行った。ヒョンジンは「僕の大好きなクリスマスがすぐ近くまで来ている感じがします」と述べ、会場を温かい雰囲気に包んだ[1]。\n\nStray Kidsは今年、音楽活動でも多忙を極めている。彼らの最新ミニアルバム『THIS & THAT』は、発売から4ヶ月経った今もBillboard 200に再エントリーし、現在90位にランクインしている[4]。また、彼らの日本での活動も活発で、フジテレビ系の『2026 FNS歌謡祭』に出演し、圧巻のパフォーマンスを披露した[2][9]。\n\nヒョンジンのディオールとの関わりは、9月のショーへの出席から始まり、今後のプロジェクトにも期待が寄せられている[1]。彼の発言からは、ファッションと音楽の両面での活動が続くことが予想される。特に、彼がファンやメンバーに贈りたいと語ったディオールのアイテムは、彼のファッションセンスとブランドへの愛着を示している。\n\nStray Kidsは、音楽のみならずファッションやメディア出演でもその存在感を増している。彼らの活動は、K-POPの枠を超えたグローバルな影響力を持ち始めていると見るのが自然だろう。ヒョンジンのディオールイベントでの登場は、その象徴的な一例であり、彼らの今後の展開にも注目が集まる。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "【レポート】Stray Kidsヒョンジン、光沢のあるブラックベロアのスーツスタイルで表参道ヒルズの大階段に登場",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/report/0000933460/"
+      },
+      {
+        "n": 2,
+        "title": "Red Velvet IRENE & SEULGIが音楽番組に登場！今週(12/7～) K-POP日本のテレビ出演情報5選",
+        "source": "Danmee",
+        "url": "https://danmee.jp/knews/k-pop/thisweek-kprogram1207/"
+      },
+      {
+        "n": 4,
+        "title": "Stray Kids’ “THIS & THAT” Re-Enters Top 100 Of Billboard 200 4 Months After Release",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1894168wpp/stray-kids-this-that-re-enters-top-100-of-billboard-200-4-months-after-release"
+      },
+      {
+        "n": 9,
+        "title": "Stray Kidsが黒レザーのロックな衣装で8人勢揃い！『FNS歌謡祭』での圧巻パフォーマンスに「世界一カッコいいグループ」「余韻がすごい」",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000930763/"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-07T19:50:19.188Z"
+  },
+  {
     "date": "2026-12-07",
     "slug": "2026-12-07",
     "kind": "group",
@@ -4620,81 +4708,5 @@
     ],
     "model": "openai:gpt-4o",
     "generated_at": "2026-10-01T13:27:38.781Z"
-  },
-  {
-    "date": "2026-09-30",
-    "slug": "2026-09-30",
-    "kind": "group",
-    "topic": "BTS",
-    "groups": [
-      "BTS"
-    ],
-    "region": "jp",
-    "title": "BTSの最新動向とその意義",
-    "dek": "BTSのメンバーが個々の活動を通じて新たな魅力を発信している。特にジンとVの動きが注目されている。",
-    "body_md": "本日、BTSのジンが仁川国際空港での姿が話題となった。彼はメンバーのジョングクのプリントが施されたTシャツを着用しており、そのユニークなファッションセンスがファンの間で大きな話題を呼んでいる[1]。このようなメンバー間の親密さを示す行動は、ファンにとっても心温まるものである。\n\n一方、BTSのVは、ロンドン発のコンシューマー・テクノロジー・ブランド「Nothing」のグローバルアンバサダーとしての活動を続けている。彼は「Nothing」のビジュアル撮影時のオフショットをInstagramで公開し、その美しい横顔とスタイリッシュなモノトーンコーデがファンの間で絶賛されている[2]。このような活動は、Vの個性と魅力をさらに引き出すものであり、彼のブランド価値を高める一助となっている。\n\nこれまでBTSは、グループとしての活動だけでなく、個々のメンバーがそれぞれの特性を活かしたソロ活動を展開してきた。特にVのように、ブランドアンバサダーとしての活動は、彼のビジュアル的な魅力を最大限に引き出す場となっている。これにより、BTS全体のブランド力も強化されることが期待される。\n\nBTSのメンバーがそれぞれの活動を通じて新たな魅力を発信し続けることは、ファンにとっても嬉しいことである。彼らの個々の活動が、グループとしてのBTSの更なる飛躍に繋がると見るのが自然だろう。今後も彼らの動向に注目が集まることは間違いない。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "BTS Jin’s T-Shirt Goes Viral After Netizens Discover Who Is On It",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/bts-jin-wearing-jungkook-tshirt-airport-goes-viral/"
-      },
-      {
-        "n": 2,
-        "title": "BTS Vが黒シャツ×サングラス姿の美しい横顔公開！「Nothing」撮影オフショットに「ポーズかわいい」「腕の綺麗さたまらない」と絶賛の声",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000890579/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-09-30T12:43:39.654Z"
-  },
-  {
-    "date": "2026-09-30",
-    "slug": "2026-09-30-2",
-    "kind": "group",
-    "topic": "KATSEYE",
-    "groups": [
-      "KATSEYE"
-    ],
-    "region": "kr",
-    "title": "KATSEYE、世界的舞台での活躍と挑戦",
-    "dek": "KATSEYEが2026年のヴィクトリアズ・シークレット・ファッションショーに出演することが決定した。彼女たちの最近の活動を振り返りつつ、その意義を考察する。",
-    "body_md": "KATSEYEが2026年のヴィクトリアズ・シークレット・ファッションショーに出演することが決定した。HYBEとGeffen Recordsによれば、このショーはロサンゼルスで10月18日に開催される予定で、KATSEYEは他の著名なアーティストたちと共にステージに立つことになる[1]。この発表は、彼女たちの国際的な人気をさらに確固たるものにするだろう。\n\nKATSEYEは最近、アメリカの人気番組『Saturday Night Live』にも出演しており、そのパフォーマンスが話題を呼んだ。しかし、同時にそのパフォーマンスには批判も集まり、特にメンバーの一部が休止中であることが影響していると見られる[2][3]。また、メンバーのダニエラがSNS上での発言を巡って批判を受けるなど、個々の活動にも注目が集まっている[2]。\n\nこのような状況下でのヴィクトリアズ・シークレット・ファッションショーへの出演は、KATSEYEにとって大きなチャンスであると同時に、彼女たちのプロフェッショナリズムが問われる場でもある。彼女たちの楽曲「Animal」がビルボードのポップエアプレイチャートでトップ15に入るなど[5]、音楽的な成功も収めているが、それを超えてパフォーマンス全体での評価を高める必要があるだろう。\n\nKATSEYEはこれまでにも「Hootie Frutti」のミュージックビデオが公開から40日で1億回再生を達成するなど[7]、視覚的なインパクトでも注目を集めてきた。今回のファッションショー出演は、彼女たちのビジュアルと音楽の融合がどのように評価されるかを試す絶好の機会となるだろう。彼女たちの今後の動向がさらに注目される中、ファンや業界関係者はそのパフォーマンスに期待を寄せている。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "KATSEYE To Perform At 2026 Victoria’s Secret Fashion Show",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1874526wpp/katseye-to-perform-at-2026-victorias-secret-fashion-show"
-      },
-      {
-        "n": 2,
-        "title": "KATSEYE’s Daniela And Boyfriend Accused Of Shading Manon — Idol Responds To Criticism",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/katseye-daniela-boyfriend-accused-shading-manon-idol-responds-criticism/"
-      },
-      {
-        "n": 3,
-        "title": "KATSEYE’s Recent Performance Hit With Wave Of Brutal Criticism",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/katseye-performance-wave-brutal-criticism/"
-      },
-      {
-        "n": 5,
-        "title": "KATSEYE’s “Animal” Enters Top 15 Of Billboard’s Radio Pop Airplay Chart for 1st Time",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1872910wpp/katseyes-animal-enters-top-15-of-billboards-radio-pop-airplay-chart-for-1st-time"
-      },
-      {
-        "n": 7,
-        "title": "KATSEYE’s “Hootie Frutti” Becomes Their Fastest MV To Hit 100 Million Views",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1872707wpp/katseyes-hootie-frutti-becomes-their-fastest-mv-to-hit-100-million-views"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-09-30T12:43:46.776Z"
   }
 ]
