@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-11",
+    "slug": "2026-12-11",
+    "kind": "group",
+    "topic": "ATEEZ",
+    "groups": [
+      "ATEEZ"
+    ],
+    "region": "kr",
+    "title": "ATEEZ、最新シングルとサンの発言が話題に",
+    "dek": "ATEEZが日本で新シングル「AIM FOR MORE」を発表し、注目を集めている。また、メンバーのサンがファッションショーでの衣装についての発言で話題となっている。",
+    "body_md": "ATEEZが2027年2月10日に日本で新シングル「AIM FOR MORE」をリリースすることが発表された。このシングルは、彼らのさらなる成長と頂点を目指す覚悟を表現した作品であり、ファンにとって待望の新作である[2]。シングルには日本オリジナル楽曲3曲とそのインストゥルメンタルが収録され、計6曲が楽しめる予定だ[2]。また、リリースを記念したショーケースやリハーサル観覧の招待も決定しており、ファンとの交流を深める機会が用意されている[2]。\n\n一方、ATEEZのメンバーであるサンは、先日出演したMBCのバラエティ番組「Radio Star」で、過去のファッションショーでの衣装についての発言が注目を集めている。彼は、ある高級ブランドのショーで着用した衣装が「ゲームの広告のようだ」との指摘を受けたことについて、「そのブランドは私をとても愛してくれている」と述べ、衣装が非常に丁寧に作られたものであったことを強調した[1]。また、彼は「自分を疑うことが恥ずかしかった」と感じたとし、自信を持って衣装を着たことを明かした[1]。\n\nATEEZは、音楽活動においても引き続き注目を集めている。先日、彼らのプレリリースシングル「Drip」がデジタルダウンロードチャートで1位を獲得し、その人気の高さを証明している[3]。これらの活動は、彼らがグローバルな舞台でさらなる成功を収めるための布石と位置づけられる。\n\nATEEZは、これまでの活動を通じて多くのファンを魅了してきた。今回の新シングルリリースとサンの発言は、彼らの多様な魅力と自信を示すものであり、今後のさらなる飛躍が期待される。ファンとの絆を深めつつ、彼らがどのように成長していくのか注目していきたい。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "ATEEZ’s San Addresses Alleged Racism By Luxury Brand",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/ateez-san-addresses-alleged-racism-luxury-brand/"
+      },
+      {
+        "n": 2,
+        "title": "ATEEZ、約6ヵ月ぶりの日本シングル「AIM FOR MORE」リリース決定！シックなスーツを身にまとった新ビジュアル公開",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000935141/"
+      },
+      {
+        "n": 3,
+        "title": "BESTie, ENHYPEN, ATEEZ, ILLIT, And MEOMURU Top Circle Weekly Charts",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1895800wpp/bestie-enhypen-ateez-illit-and-meomuru-top-circle-weekly-charts"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-10T22:59:38.422Z"
+  },
+  {
+    "date": "2026-12-11",
+    "slug": "2026-12-11-2",
+    "kind": "group",
+    "topic": "NCT",
+    "groups": [
+      "NCT"
+    ],
+    "region": "jp",
+    "title": "NCTの新たな展開と元メンバーの動向",
+    "dek": "NCT WISHが日本初のTVCM出演を果たす一方、元NCTのマーク・リーは批判に直面している。",
+    "body_md": "NCT WISHが日本で初めてTVCMに出演することが決定した。はるやまのフレッシャーズ向け新CMで、NCT WISHは「BOY MEETS GIRL」を披露し、スーツを着こなす姿が注目されている[2]。このCMは2027年1月から放映予定で、NCT WISHにとっては大きなステップアップとなるだろう。彼らは先日、大阪のユニバーサル・スタジオ・ジャパンでスペシャルライブを行い、多くのファンを魅了したばかりである[3]。\n\n一方、元NCTメンバーのマーク・リーは、グループを離れてから様々な批判を浴びている。彼のソロ活動への理由説明や、物議を醸した衣装選びが批判の対象となっている[1][4][5]。特に、彼のInstagramフォロワー数が減少していることは、人気への影響が懸念される[1]。\n\nNCT WISHの日本での活動は、グループの国際的な影響力をさらに高めるものであり、彼らの成長が期待される。一方で、マーク・リーの状況は、アイドルが直面するプレッシャーや批判の厳しさを浮き彫りにしている。彼の今後の動向がどのように展開するか、注目されるところである。\n\nNCT WISHのTVCM出演やライブ活動は、彼らのポジティブなイメージを強化する一方で、マーク・リーのケースはアイドルのキャリアがいかに不安定であるかを示している。これらの動きは、ポップカルチャーのダイナミズムを象徴するものであり、ファンや業界関係者にとっても興味深い展開であると言える。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "Falling Off? Has Former NCT Mark Lee’s Popularity Really Been Affected By His Multiple Controversies?",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/stories/mark-lee-scandal-affecting-popularity/"
+      },
+      {
+        "n": 2,
+        "title": "NCT WISHがスーツを着こなす！はるやまのフレッシャーズ向け新TVCMに出演決定",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000934706/"
+      },
+      {
+        "n": 3,
+        "title": "【レポート】NCT WISHが冬のユニバーサル・スタジオ・ジャパンでスペシャルライブ！「みんな“超幸せ”でいてね！」(リク）",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/report/0000932409/"
+      },
+      {
+        "n": 4,
+        "title": "Ex-NCT Mark Lee’s Strong Connection To Alleged Anti-LGBTQIA+ Organization Surfaces",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/ex-nct-mark-lee-strong-connection-alleged-anti-lgbtqia-organization-surfaces/"
+      },
+      {
+        "n": 5,
+        "title": "Former NCT Mark Lee’s Reason Of Going Solo After Leaving SM Entertainment Sparks Major Backlash",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/mark-lee-reason-leaving-sm-nct-backlash-nct/"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-10T22:59:44.400Z"
+  },
+  {
     "date": "2026-12-10",
     "slug": "2026-12-10",
     "kind": "group",
@@ -4674,69 +4756,5 @@
     ],
     "model": "openai:gpt-4o",
     "generated_at": "2026-10-04T12:29:13.667Z"
-  },
-  {
-    "date": "2026-10-03",
-    "slug": "2026-10-03",
-    "kind": "group",
-    "topic": "Snow Man",
-    "groups": [
-      "Snow Man"
-    ],
-    "region": "jp",
-    "title": "Snow Manの最新アルバムと多彩な活動",
-    "dek": "Snow Manが新アルバム『AMENITY』のジャケット撮影ビハインドを公開した。多方面での活動が続く彼らの魅力を探る。",
-    "body_md": "Snow Manが新アルバム『AMENITY』のジャケット撮影ビハインドムービーを公開した。真っ赤なホテルマンルックに身を包んだメンバーたちが、丸テーブルを囲んで和気あいあいとした様子を見せている[1]。ファンからは「ドアップもかっこいい」「こーじの寝顔かわいすぎ」といった声が寄せられており、彼らの親しみやすさとスタイリッシュさが同居する魅力が伺える。\n\nSnow Manはこれまで、個々のメンバーが多方面で活躍してきた。例えば、渡辺翔太は相葉雅紀と共に『嗚呼!!みんなの動物園』で保護犬のトリミングに挑戦し、笑顔の2ショットが話題となった[2]。また、深澤辰哉と渡辺翔太は『新しいカギ』の「学校かくれんぼ」に参戦し、全校生徒2,000人を相手にする特大スケールの企画に挑んでいる[4]。このように、彼らの活動は音楽だけにとどまらず、バラエティ番組や社会貢献活動にまで広がっている。\n\nこれらの活動を通じて、Snow Manはエンターテインメントの枠を超えた存在感を示していると言えるだろう。彼らの多様な活動は、ファンに新たな魅力を提供し続けている。特に、個々のメンバーがそれぞれの得意分野で活躍することで、グループ全体の魅力をさらに引き立てていると見るのが自然だ。\n\n結びとして、Snow Manの最新アルバム『AMENITY』は、彼らの成長と多様な魅力を象徴する作品となるだろう。ファンはもちろん、これまで彼らに触れてこなかった人々にも、新たな発見をもたらすに違いない。今後の彼らの活動にも期待が高まる。[1][2][4]",
-    "sources": [
-      {
-        "n": 1,
-        "title": "Snow Man真っ赤なホテルマンルックで丸テーブルを囲みわちゃわちゃ！『AMENITY』ジャケ写メイキングに「ドアップもかっこいい」「こーじの寝顔かわいすぎ」「こんなホテルに泊まってみたい」",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000892682/"
-      },
-      {
-        "n": 2,
-        "title": "相葉雅紀、大人カジュアルがおしゃれ！デニムからゴルフウェアまで！櫻井翔、BTS・JIN、Snow Man渡辺翔太との2ショットも",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000889516/"
-      },
-      {
-        "n": 4,
-        "title": "Snow Man深澤辰哉＆渡辺翔太、全校生徒2,000人の“学校かくれんぼ”に参戦！「僕たち、コンサートで5万人くらい相手にしているので大丈夫です！」",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000892396/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-03T11:46:52.739Z"
-  },
-  {
-    "date": "2026-10-03",
-    "slug": "2026-10-03-2",
-    "kind": "group",
-    "topic": "King & Prince",
-    "groups": [
-      "King & Prince"
-    ],
-    "region": "jp",
-    "title": "髙橋海人、KAITOとしてソロ活動を開始",
-    "dek": "King & Princeの髙橋海人がKAITO名義でソロ活動を開始する。1stデジタルシングル「swim?」を10月5日にリリースし、同日0時にMVを公開する予定だ。",
-    "body_md": "本日、King & Princeの髙橋海人が「KAITO」としてソロ活動を開始することが発表された。彼の1stデジタルシングル「swim?」は10月5日にリリースされ、同日0時にMVも公開される予定である[1][2]。この楽曲は、作詞作曲からアートワーク、MVに至るまで、すべてのクリエイティブにKAITO自身が関与しており、彼の人間性が表現された名刺代わりの一曲となっている[1][2]。  \n  \n髙橋海人は2018年にKing & Princeのメンバーとしてデビューし、アーティストとしてだけでなく俳優としても活躍してきた。彼は美術展でアンバサダーを務めたり、ラグジュアリーブランドで自身の描いたアイテムを発売したりと、多岐にわたる活動を展開している[1]。また、2026年9月には全国7都市8開催で初の個展『不思議なセロル展 created by 高橋海人』を開催するなど、独自の感性を持つアーティストとしての地位を確立している[1]。  \n  \n今回のソロプロジェクトの始動にあたって、KAITOの公式YouTubeチャンネルとTikTokも開設され、10月4日にはFAMILY CLUB online、Instagram、YouTube、TikTokの4つのプラットフォームを使った「リリース直前生配信リレー」が実施される[1][2]。この生配信リレーでは、1stデジタルシングルリリースにかけた想いやこだわりが本人の口から語られる予定であり、ファンにとっては見逃せない機会となるだろう[1]。  \n  \n髙橋海人のソロ活動開始は、彼のアーティストとしての新たな一面を示すものであり、King & Princeの活動にとっても重要な意味を持つ。グループとしての活動と並行して、個々のメンバーがそれぞれの個性を活かしたソロ活動を展開することは、グループ全体の魅力をさらに引き立てることになるだろう。KAITOとしての彼の動きが、今後どのように展開していくのか注目される。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "King & Prince髙橋海人「KAITO」としてソロ活動を開始！1stデジタルシングル「swim?」リリース決定",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000892857/"
-      },
-      {
-        "n": 2,
-        "title": "King & Prince 髙橋海人、“KAITO”名義でソロ活動開始 1stシングル「swim?」配信リリース＆MV公開",
-        "source": "Real Sound 音楽",
-        "url": "https://realsound.jp/2026/10/post-2542935.html"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-03T11:46:57.619Z"
   }
 ]
