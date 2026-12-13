@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-14",
+    "slug": "2026-12-14",
+    "kind": "group",
+    "topic": "ILLIT",
+    "groups": [
+      "ILLIT"
+    ],
+    "region": "kr",
+    "title": "ILLIT、K-POPシーンでの躍進が続く",
+    "dek": "ILLITが音楽チャートでの成功を続けている。彼らの最新の動きとその背景を探る。",
+    "body_md": "ILLITが今週も音楽シーンで大きな注目を集めている。彼らの楽曲「You’re Under Arrest」がSoompiのK-Popミュージックチャートで3週連続の1位を獲得し、さらにMBCの「Music Core」では8度目の音楽番組トロフィーを手にした[2][4]。また、彼らの最新ミニアルバム「BREAK EVEN」はBillboard 200で5週連続チャートインを果たし、K-Popガールグループとして2026年最長の記録を樹立した[3]。  \n\nILLITのこの成功は偶然ではない。彼らはデビュー以来、独自の音楽スタイルと強力なパフォーマンスでファンを魅了してきた。特に「You’re Under Arrest」は、リリース直後から音楽番組でのパフォーマンスが話題を呼び、幅広い支持を集めている[4]。また、メンバーのWONHEEとIROHAがバラエティ番組『スクール革命！』に出演し、その個性を発揮することで、さらなるファン層の拡大にも貢献している[5]。  \n\nこのような成功の背景には、ILLITのメンバーたちの多才さとチームワークがあると見るのが自然だろう。彼らは音楽だけでなく、バラエティ番組やファンとの交流を通じて多面的な魅力を発信している。特にWONHEEは、最近のバラエティ番組での発言が物議を醸したが、これも彼女の率直なキャラクターがファンに支持されている証拠といえる[8]。  \n\nILLITの今後の展開にも注目が集まる。彼らの音楽はもちろん、メンバー個々の活動がどのようにグループ全体の人気に寄与していくのか、ファンとしては見逃せないポイントだ。彼らが次にどのようなステージを見せてくれるのか、期待が高まるばかりである。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "TXT, ATEEZ, Stray Kids, CORTIS, ILLIT, ENHYPEN, P1Harmony, BTS, LNGSHOT, And More Claim Top Spots On Billboard World Albums Chart",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1896805wpp/txt-ateez-stray-kids-cortis-illit-enhypen-p1harmony-bts-lngshot-and-more-claim-top-spots-on-billboard-world-albums-chart"
+      },
+      {
+        "n": 2,
+        "title": "Soompi’s K-Pop Music Chart 2026, December Week 3",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1896698wpp/soompis-k-pop-music-chart-2026-december-week-3"
+      },
+      {
+        "n": 3,
+        "title": "ILLIT’s “BREAK EVEN” Becomes Longest-Charting K-Pop Girl Group Album Of 2026 On Billboard 200",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1896658wpp/illits-break-even-becomes-longest-charting-k-pop-girl-group-album-of-2026-on-billboard-200"
+      },
+      {
+        "n": 4,
+        "title": "Watch: ILLIT Snags 8th Win For “You’re Under Arrest” On “Music Core”; Performances By tripleS Aura, ONF, And More",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1896637wpp/watch-illit-snags-8th-win-for-youre-under-arrest-on-music-core-performances-by-triples-aura-onf-and-more"
+      },
+      {
+        "n": 5,
+        "title": "ILLITイロハ『スクール革命！』で驚異の体内時計を披露！ウォンヒはオードリー春日とタイマンバトル",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000936815/"
+      },
+      {
+        "n": 8,
+        "title": "ILLIT’s Wonhee Faces Criticism Over Profanity on ‘Running Man’ in Front of Senior Stars",
+        "source": "KBIZoom",
+        "url": "https://kbizoom.com/illit-wonhee-running-man-profanity-controversy/"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-13T21:51:44.301Z"
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "2026-12-14-2",
+    "kind": "group",
+    "topic": "SixTONES",
+    "groups": [
+      "SixTONES"
+    ],
+    "region": "jp",
+    "title": "SixTONES、2026年の活動を振り返る",
+    "dek": "SixTONESが『anan』の表紙を飾り、2026年の活動を振り返る。彼らの6周年を彩った出来事とその意義を探る。",
+    "body_md": "本日、SixTONESが12月23日に発売される『anan』の表紙を飾ることが発表された。これは、彼らがanan AWARD 2026で大賞を受賞したことを記念するものである[2]。この号では、彼らの2026年の活動を振り返るインタビューや、ライブ感溢れるショットが掲載される予定だ[2]。特に、オールブラックのスーツでの撮影は、彼らのクールさと華やかさを存分に感じさせるものとなっている[2]。\n\n2026年はSixTONESにとって、結成6周年を迎えた特別な年であった。彼らはこの一年を通して、数々の活動を展開してきた。例えば、11月にはライブ規模ランキングで上位にランクインし、メモリアルな大規模ライブを行ったことが注目された[9]。また、テレビ番組や雑誌の表紙を飾るなど、多方面での活躍が見られた[1][4][5]。\n\nSixTONESの活動は、彼らの音楽性とエンターテインメント性を両立させるものであり、ファンにとっても記憶に残るものとなった。特に、彼らのパフォーマンス哲学や個々のメンバーの成長は、グループとしての一体感をさらに強めたと見るのが自然だろう。髙地優吾が「10割ではなく7割の力で臨む」と語ったように、彼らは常に余裕を持ちつつも全力で楽しむ姿勢を貫いている[7]。\n\nこのように、2026年はSixTONESにとって飛躍の年であったと言える。彼らはこれからも多くのファンと共に、新たなステージへと進んでいくだろう。彼らの活動がどのように展開されていくのか、今後も注目していきたい。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "藤井フミヤと森本慎太郎（SixTONES）が福岡で縁起物を食べ尽くす！『オー！マイゴッド！2027元日SP』放送決定",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000937233/"
+      },
+      {
+        "n": 2,
+        "title": "SixTONES“6人”で走り続けた2026年を振り返る！オールブラックのスーツで『anan』表紙に登場",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000937017/"
+      },
+      {
+        "n": 4,
+        "title": "SixTONES・髙地優吾が相葉雅紀と、獲れたての魚を使った寿司やあら汁作りに挑戦！『相葉マナブ』2時間SP今夜放送",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000936951/"
+      },
+      {
+        "n": 5,
+        "title": "SixTONES髙地優吾、なにわ男子・大橋和也ら13名が『テレ東系 旅の日』参戦決定！「何か聞いていた話と違いました（笑）」（髙地）",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000936797/"
+      },
+      {
+        "n": 7,
+        "title": "SixTONES髙地優吾、独自のパフォーマンス哲学を赤裸々に告白！「10割ではなく7割の力で臨む」",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000936017/"
+      },
+      {
+        "n": 9,
+        "title": "ライブ規模ランキングTOP30（2026年11月）：YOASOBI、Snow Man、SixTONES、Fujii Kaze（藤井 風）、BIGBANGら上位に",
+        "source": "Real Sound 音楽",
+        "url": "https://realsound.jp/2026/12/post-2609088.html"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-13T21:51:48.401Z"
+  },
+  {
     "date": "2026-12-13",
     "slug": "2026-12-13",
     "kind": "group",
@@ -4758,75 +4864,5 @@
     ],
     "model": "openai:gpt-4o",
     "generated_at": "2026-10-07T13:33:38.892Z"
-  },
-  {
-    "date": "2026-10-06",
-    "slug": "2026-10-06",
-    "kind": "group",
-    "topic": "BLACKPINK",
-    "groups": [
-      "BLACKPINK"
-    ],
-    "region": "kr",
-    "title": "BLACKPINKの最新動向とその背景",
-    "dek": "BLACKPINKのメンバーが最近注目を集めている。ファッションショーやSNSでの活動が話題となっているが、その背景には何があるのか。",
-    "body_md": "BLACKPINKのメンバーが最近、さまざまな話題を提供している。まず、ジェニーがパリで行われたシャネルのファッションショーでのスタイリングを巡り、他のアイドルと比較される形で注目を集めた。ネット上では、ジェニーのスタイリングが他のアイドルよりも優遇されているとの声が上がっている[1]。一方で、リサは自身のInstagramに投稿した露出度の高い衣装が物議を醸し、韓国のネットユーザーから批判を受けている[2]。さらに、リサの「無礼な」行動を捉えたクリップが拡散され、議論を呼んでいるが、多くのファンは彼女を擁護している[3]。\n\nこれらの出来事は、BLACKPINKがデビュー以来築いてきた影響力を再確認させるものである。彼女たちのデビュー曲「BOOMBAYAH」のミュージックビデオが19億ビューを超え、K-POPデビューMVとして初の快挙を達成したことも、その影響力を裏付けている[4]。デビューから10年を経た現在も、彼女たちは新たな記録を打ち立て続けている。\n\nこれらの動きは、BLACKPINKが単なるアイドルグループを超え、ファッションや社会的な議論にまで影響を与える存在であることを示していると言えるだろう。ジェニーやリサがファッションや個人の表現を通して注目を集めることは、彼女たちがアイドルとしての枠を超えた活動を行っている証拠である。これにより、彼女たちの影響力は音楽だけにとどまらず、広範な分野に及んでいると位置づけられる。\n\n結びとして、BLACKPINKのメンバーはそれぞれが個々の活動を通じて新たな挑戦を続けている。これらの動きは、彼女たちが今後どのような方向に進むのかを示唆するものであり、ファンや業界関係者にとっても注目すべきポイントである。彼女たちが築く新たな歴史に、今後も目が離せない。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "BLACKPINK’s Jennie Allegedly Receives “Better” Treatment Compared To Another Female Idol",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/blackpink-jennie-allegedly-getting-better-treatment-chanel-illit-wonhee/"
-      },
-      {
-        "n": 2,
-        "title": "BLACKPINK Lisa’s Sexy And Revealing Outfits In Instagram Post Spark Major Backash",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/blackpink-lisa-sexy-revealing-outfits-in-instagram-post-spark-major-backash/"
-      },
-      {
-        "n": 3,
-        "title": "Viral Clip Of BLACKPINK Lisa’s “Rude” Behavior Sparks Heated Debate",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/clip-blackpink-lisa-rude-behavior-heated-debate/"
-      },
-      {
-        "n": 4,
-        "title": "【韓流】BLACKPINKのデビュー曲MVが19億ビュー超え 10年２カ月で",
-        "source": "日刊スポーツ 芸能",
-        "url": "https://www.nikkansports.com/entertainment/news/202610060000299.html"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-06T13:24:22.868Z"
-  },
-  {
-    "date": "2026-10-06",
-    "slug": "2026-10-06-2",
-    "kind": "group",
-    "topic": "Mrs. GREEN APPLE",
-    "groups": [
-      "Mrs. GREEN APPLE"
-    ],
-    "region": "jp",
-    "title": "Mrs. GREEN APPLE、新曲制作の舞台裏に迫る",
-    "dek": "Mrs. GREEN APPLEが新曲「ア・ポステリオリ」の制作舞台裏を公開した。アルバム『POPS』の成功の背景を探る。",
-    "body_md": "本日、Mrs. GREEN APPLEが新曲「ア・ポステリオリ」の制作舞台裏を紹介する映像を公開した。この楽曲は、9月30日に発売されたアルバム『POPS』に収録されており、そのMVは光と影を駆使した大胆な映像表現で話題を集めている[1]。公開からわずか6日で700万回再生を突破するなど、ファンの関心を引き続けている[1]。  \n  \nアルバム『POPS』は、リリース直後からオリコン週間アルバムランキングで1位を獲得し、初週売上は64.6万枚を記録した[4]。この成功の背景には、楽曲制作の緻密さとメンバーの音楽に対する情熱がある。大森元貴がトータルプロデュースを手掛け、若井滉斗や藤澤涼架が変拍子を多用した難曲に挑んだことが、アルバムのクオリティを高めている[1]。  \n  \nMrs. GREEN APPLEの音楽は、単なるポップスの枠を超え、視覚的なインパクトと音楽的な挑戦を融合させていると見るのが自然だろう。彼らの楽曲は、聴く者に新たな体験を提供し、音楽の可能性を広げる役割を果たしている。特に「ア・ポステリオリ」のような作品は、彼らの音楽的探求心を象徴していると位置づけられる。  \n  \n今後もMrs. GREEN APPLEは、音楽の枠を広げ続けるだろう。彼らの活動は、ポップカルチャーの新たな潮流を生み出す可能性を秘めており、今後の展開にも注目が集まる。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "Mrs. GREEN APPLE、新曲「ア・ポステリオリ」の制作舞台裏に迫るBehind the Scenes映像公開",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000894861/"
-      },
-      {
-        "n": 4,
-        "title": "Mrs. GREEN APPLE、最新アルバム『POPS』が2作連続初週売上50万枚超えでオリコン1位に！シングルは日向坂46が18作連続首位獲得",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000894007/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-06T13:24:32.235Z"
   }
 ]
