@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-17",
+    "slug": "2026-12-17",
+    "kind": "group",
+    "topic": "TOMORROW X TOGETHER",
+    "groups": [
+      "TOMORROW X TOGETHER"
+    ],
+    "region": "jp",
+    "title": "TXTの最新動向とその背景",
+    "dek": "TOMORROW X TOGETHERが米国の音楽イベントに初出演し、話題を集めている。彼らの活動を振り返り、その意味を考察する。",
+    "body_md": "TOMORROW X TOGETHER（以下、TXT）が米国の年末恒例の音楽イベント『iHeartRadio Jingle Ball Tour』に初出演した。ニューヨーク、ボストン、ワシントンD.C.でのステージは、彼らにとって新たな挑戦であり、現地でのファンとの交流を深める機会となった[1][4]。この出演は、彼らが国際的な舞台での存在感を強めていることを示すものである。\n\nTXTは、最新のミニアルバム『PERFECT STORM』で物理アルバムチャートの11月の月間ランキングで1位を獲得するなど、音楽的な成功も収めている[2]。このアルバムは、Billboardのワールドアルバムチャートでも連続して1位を維持しており、彼らの音楽が広く受け入れられていることを示している[6]。\n\n一方で、TXTは最近の海外公演で「人種差別」と「不敬」を受けたとの報告があり、ネット上で大きな議論を巻き起こしている[3]。このような状況は、彼らが直面する国際的な課題を浮き彫りにしており、今後の活動における重要な課題となるだろう。\n\nこうした背景を踏まえると、TXTの活動は単なる音楽活動にとどまらず、国際的な文化交流の一環として位置づけられる。彼らの成功は、K-POPが世界的な文化現象として定着していることを示す一方で、国際社会における多様性の受容と理解の促進に寄与する可能性を秘めている。これからのTXTの活動は、音楽業界だけでなく、広く社会に影響を与えるものとして注目されるだろう。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "TXTボムギュがオールブラック姿で冬の街を散策！鏡越しの自撮りや儚げな表情に「ほんと造形美とんでもない」「トナカイ姿載せてくるの好き」",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000938914/"
+      },
+      {
+        "n": 2,
+        "title": "TXT, BESTie, CODE KUNST & BTS’s Jungkook, Mark Lee, A2O LITE, RESCENE, ILLIT, And MEOMURU Top Circle Monthly And Weekly Charts",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1897608wpp/txt-bestie-code-kunst-btss-jungkook-mark-lee-a2o-lite-rescene-and-illit-top-circle-monthly-and-weekly-charts"
+      },
+      {
+        "n": 3,
+        "title": "TXT Faces “Racism” And “Disrespect” During Recent Overseas Performance",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/txt-faces-racism-disrespect-recent-overseas-performance/"
+      },
+      {
+        "n": 4,
+        "title": "TXT5人が黒のスリムパンツで勢ぞろい！長い脚が際立つクールな衣装と猫耳ポーズのギャップに「ずっとかわいくてやばい」",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000938199/"
+      },
+      {
+        "n": 6,
+        "title": "TXT, ATEEZ, Stray Kids, CORTIS, ILLIT, ENHYPEN, P1Harmony, BTS, LNGSHOT, And More Claim Top Spots On Billboard World Albums Chart",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1896805wpp/txt-ateez-stray-kids-cortis-illit-enhypen-p1harmony-bts-lngshot-and-more-claim-top-spots-on-billboard-world-albums-chart"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-16T17:22:03.967Z"
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "2026-12-17-2",
+    "kind": "group",
+    "topic": "NCT",
+    "groups": [
+      "NCT"
+    ],
+    "region": "jp",
+    "title": "NCTのYUTA、ソロ活動とグループの新たな展開",
+    "dek": "NCT 127のYUTAがソロEP『DEFY』を発表し、新たな挑戦を始めた。NCT WISHも日本での活動を強化している。",
+    "body_md": "NCT 127のメンバーであるYUTAが、初のソロEP『DEFY』を来年3月にリリースすることが発表された[1]。この作品はYUTAが全曲の作詞に参加し、ミクスチャーロックからバラードまで幅広いサウンドを取り入れた内容となっている[1]。ソニー・ミュージックレーベルズへの移籍後、初のリリースとなるこのEPは、YUTAの新たな魅力を引き出すものと期待される[1]。彼のソロ活動は、NCT 127のグループ活動とは異なる一面を見せるものであり、ファンにとっても新鮮な驚きとなるだろう。\n\n一方で、NCTの新ユニットであるNCT WISHも日本での活動を本格化させている。彼らは、はるやまの新TVCMに出演し、日本初のCM出演を果たした[4]。さらに、ユニバーサル・スタジオ・ジャパンでのスペシャルライブも成功を収め、ファンとの距離を縮めた[5]。これらの活動は、NCT WISHが日本市場での存在感を高めるための戦略的な一歩と位置づけられる。\n\nこれまでのNCTの動きを振り返ると、メンバーのソロ活動や新ユニットの展開は、グループ全体の多様性を示すものである。特にYUTAのソロ活動は、彼個人のアーティストとしての成長を示すと同時に、NCT全体のブランド力を強化する役割を果たすと見るのが自然だろう。また、NCT WISHの日本での活動強化は、K-POPのグローバルな影響力をさらに拡大する一助となるだろう。\n\n結びとして、NCTのメンバーそれぞれが異なる道を歩む中で、グループ全体としての結束力をどう維持し、発展させていくかが今後の課題となる。YUTAのソロ活動やNCT WISHの日本での成功は、NCTの多様性を象徴するものであり、これからの活動にも大いに注目していきたい。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "NCT 127・YUTA、全6曲の作詞に参加した初EP 『DEFY』リリース決定！新アーティストビジュアル＆ロゴ公開",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000939169/"
+      },
+      {
+        "n": 4,
+        "title": "NCT WISHがスーツを着こなす！はるやまのフレッシャーズ向け新TVCMに出演決定",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000934706/"
+      },
+      {
+        "n": 5,
+        "title": "【レポート】NCT WISHが冬のユニバーサル・スタジオ・ジャパンでスペシャルライブ！「みんな“超幸せ”でいてね！」(リク）",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/report/0000932409/"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-16T17:22:11.562Z"
+  },
+  {
     "date": "2026-12-16",
     "slug": "2026-12-16",
     "kind": "group",
@@ -4776,99 +4858,5 @@
     ],
     "model": "openai:gpt-4o",
     "generated_at": "2026-10-08T13:39:02.167Z"
-  },
-  {
-    "date": "2026-10-08",
-    "slug": "2026-10-08-2",
-    "kind": "group",
-    "topic": "ATEEZ",
-    "groups": [
-      "ATEEZ"
-    ],
-    "region": "kr",
-    "title": "ATEEZ、新作ティーザーでAI使用に批判殺到",
-    "dek": "ATEEZが新作ティーザーを公開し、AIの使用に対する批判が巻き起こっている。彼らの人気の高まりとともに、今回の騒動の背景と意味を探る。",
-    "body_md": "本日、ATEEZが新作「GOLDEN HOUR: Part 6」のティーザーを公開したが、その内容がネット上で大きな議論を呼んでいる。特にAIの大規模な使用が批判の的となっており、多くのネットユーザーがその影響を懸念している[1]。ATEEZはデビュー以来、独自のコンセプトで注目を集めてきたが、今回のティーザーは彼らの「海賊」テーマに回帰するものだった[1]。\n\nこれまでATEEZは、独創的なコンセプトとビジュアルでファンを魅了してきた。特に2018年のデビュー当初から「海賊」テーマを基軸にした作品は、彼らのユニークなスタイルとして定着している[1]。しかし、今回のティーザーが公開された直後から、AI技術の多用が「恐ろしい」との批判が噴出している[1]。AIの使用が音楽業界に与える影響については、これまでも議論が続いており、ATEEZのような人気グループがこの技術を採用することは、さらなる波紋を呼ぶ可能性がある。\n\nこの騒動は、ATEEZの人気が上昇していることも一因と考えられる。彼らは最近のビルボードワールドアルバムチャートでも上位にランクインしており[4]、その影響力は増すばかりである。こうした背景から、ファンや業界関係者が彼らの動向に注目しているのは自然なことだろう。AIの使用に対する批判は、彼らのクリエイティブな試みを制約するものではなく、むしろ新たな挑戦への期待の裏返しとも言える。\n\n結びとして、ATEEZの今回の騒動は、彼らのアーティストとしての成長過程の一部と見るのが自然だろう。AI技術の活用は賛否両論を生むが、彼らがどのようにこの技術を音楽に取り入れていくのか、今後の動向に注目が集まる。ファンの期待に応える形で、ATEEZが新たな地平を切り開くことを期待したい。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "ATEEZ Embroiled In Major Controversy With New Comeback — Inciting Fury",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/ateez-embroiled-in-major-controversy-new-comeback-inciting-fury/"
-      },
-      {
-        "n": 2,
-        "title": "Watch: ATEEZ Announces November Comeback Date With Exciting “CRASH TO BEGIN” Teaser",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1876093wpp/watch-ateez-announces-november-comeback-date-with-exciting-crash-to-begin-teaser"
-      },
-      {
-        "n": 4,
-        "title": "Stray Kids, EVAN, ENHYPEN, CORTIS, ILLIT, TUIDE, BTS, LE SSERAFIM, ATEEZ, And More Sweep Top Spots On Billboard World Albums Chart",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1875434wpp/stray-kids-evan-enhypen-cortis-illit-tuide-bts-le-sserafim-ateez-and-more-sweep-top-spots-on-billboard-world-albums-chart"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-08T13:39:10.812Z"
-  },
-  {
-    "date": "2026-10-07",
-    "slug": "2026-10-07",
-    "kind": "group",
-    "topic": "Snow Man",
-    "groups": [
-      "Snow Man"
-    ],
-    "region": "jp",
-    "title": "Snow Manの新アルバムがオリコン1位に",
-    "dek": "Snow Manの最新アルバム『AMENITY』が発売初日にオリコンデイリー1位を獲得した。76.6万枚の初日売上を記録し、ファンの期待に応える結果となった。",
-    "body_md": "本日、Snow Manの最新アルバム『AMENITY』が発売され、初日で76.6万枚を売り上げ、オリコンデイリーアルバムランキングで1位を獲得した[1]。このアルバムは架空のホテル「HOTEL ALL SUITE」を舞台に、メンバーが案内人として楽曲を届けるというコンセプトで制作されている[1]。初回盤には様々な映像特典が含まれており、ファンにとっては見逃せない内容となっている[5]。\n\nこれまでのSnow Manは、デビュー以来多くのヒットを飛ばし続けてきたが、今回のアルバムもその期待に応える形となった。特に、アルバムのリード曲「グッタイム」は、ファンの間で大きな話題を呼んでおり、SNS上でも多くの反響を得ている[2][3]。また、アルバムリリースに先立ち、Snow Manのメンバーが出演するCMや広告展開も積極的に行われており、彼らの多角的な活動がアルバムの成功に寄与していると見られる[9][10]。\n\nコラムニストとしての見立てでは、Snow Manの成功は単に音楽活動にとどまらず、彼らのエンターテインメント性やファンとのコミュニケーション力によるものと位置づけられる。彼らは音楽だけでなく、ドラマやバラエティ番組、広告など多岐にわたるメディアでの露出を通じて、ファンベースを拡大し続けている。特に、目黒蓮のように個々のメンバーがドラマや映画で活躍することによって、グループ全体の知名度を高めていることが大きい[7]。\n\n結びとして、Snow Manの『AMENITY』の成功は、彼らの持つ多様な魅力を最大限に活かした結果であるといえるだろう。今後も彼らの活動がどのように進化していくのか、ファンのみならずポップカルチャー全体にとっても注目すべきポイントである。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "Snow Manの最新アルバム『AMENITY』がオリコンデイリー1位獲得！初日売上は76.6万枚を記録",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000895577/"
-      },
-      {
-        "n": 2,
-        "title": "渡辺翔太のドアップにファン悶絶！深澤辰哉＆宮舘涼太＆ラウールも次々と顔をのぞかせ“ぴょんぴょん跳ねる”姿に「かわいいが渋滞」「しょっぴーバブすぎる」「スタイル抜群」の声",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000895356/"
-      },
-      {
-        "n": 3,
-        "title": "Snow Manから『AMENITY』への招待状！“いつもの今日を、少しだけ特別に。”のメッセージに「おもてなしの心伝わってるよ」「素敵なメッセージ」と反響",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000895121/"
-      },
-      {
-        "n": 5,
-        "title": "Snow Man、16thアルバム『AMENITY』詳細発表 「マドラー」MVやメイキング映像収録が明らかに",
-        "source": "Real Sound 音楽",
-        "url": "https://realsound.jp/2026/10/post-2545395.html"
-      },
-      {
-        "n": 7,
-        "title": "目黒蓮（Snow Man）も最高の笑顔で撮影終了を報告！『SHOGUN 将軍』シーズン2特別映像公開",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000894904/"
-      },
-      {
-        "n": 9,
-        "title": "Snow Man、カルビー『miino』新TVCM出演 “そら豆・くり・さつまいも”の3チームで大行進",
-        "source": "Real Sound 音楽",
-        "url": "https://realsound.jp/2026/10/post-2544723.html"
-      },
-      {
-        "n": 10,
-        "title": "目黒蓮が“ベレー帽×ニット”の秋コーデでにっこり！「めちゃくちゃかわいい」「めめの笑顔があたたかい」「最高のビジュ」「秋の目黒さんで感謝」の声",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000894591/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-07T13:33:33.129Z"
   }
 ]
