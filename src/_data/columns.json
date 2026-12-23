@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-23",
+    "slug": "2026-12-23",
+    "kind": "group",
+    "topic": "aespa",
+    "groups": [
+      "aespa"
+    ],
+    "region": "kr",
+    "title": "aespaの最新動向とその波紋",
+    "dek": "aespaがハリウッドスターとの交流や新たな広告活動で物議を醸している。これらの動きは、彼女たちのキャリアにどのような影響を与えるのか。",
+    "body_md": "本日、韓国の人気ガールズグループaespaのメンバー、KarinaとWinterが、ハリウッドの「アベンジャーズ」シリーズの俳優たちとの交流をめぐって大きな議論を巻き起こしている[1][3]。この交流は、Chris HemsworthやChris Evansといった著名な俳優たちとのビデオ撮影の一環で行われたものである[1]。特にWinterの行動は、BTSのJungkookとの交際の噂とも結びつけられ、さらなる批判を呼んでいる[3]。  \n\nさらに、aespaは新たにコカ・コーラのモデルに起用されることが発表され、これもまた激しい批判を受けている[2]。この批判は、ガザでの紛争に関連する企業活動に対する反発が背景にある[2]。他のアイドルグループが同様の活動で非難を受けてきたことから、aespaも同様の反応を受けるのではないかという声が上がっている[2]。  \n\nこれまでの経緯を振り返ると、aespaは音楽活動だけでなく、さまざまなメディア露出やコラボレーションを通じてその存在感を高めてきた[6][7]。彼女たちの活動は、ファン層の拡大とともに、社会的な影響力を持つようになっている。しかし、その影響力が今回のように批判を招くこともある。  \n\nコラムニストとしての見立てとしては、aespaの今回の動きは、彼女たちが単なるアイドルグループを超え、グローバルなエンターテインメント界での存在感を示す一方で、その影響力の大きさが新たな責任を伴うことを示していると位置づけられる。特に、社会的な問題に対する意識が高まる中で、彼女たちの活動がどのように受け取られるかは、今後のキャリアに大きな影響を与えるだろう。  \n\n結びとして、aespaの活動は、エンターテインメント業界における新たな挑戦を象徴していると言える。彼女たちが直面する批判は、彼女たちの人気と影響力の裏返しであり、これをどう乗り越えるかが今後の鍵となるだろう。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "aespa Karina’s Interactions With Top “Avengers” Stars Stirs Up Major Controversy",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/aespa-karina-interactions-avengers-chris-hemsworth-evan-controversy/"
+      },
+      {
+        "n": 2,
+        "title": "aespa’s New Announcement Incites Wave Of Intense Criticism",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/aespa-backlash-announcement/"
+      },
+      {
+        "n": 3,
+        "title": "aespa Winter’s Behavior With Actor Chris Hemsworth Incites Criticism — Linked To BTS’s Jungkook Dating Rumors",
+        "source": "Koreaboo",
+        "url": "https://www.koreaboo.com/news/aespa-winters-behavior-chris-hemsworth-incites-criticism-linked-bts-jungkook-dating-rumors/"
+      },
+      {
+        "n": 6,
+        "title": "ILLITが「有吉の壁SP」に登場！今週(12/21～) 日本のテレビ K-POPアーティスト出演情報6選",
+        "source": "Danmee",
+        "url": "https://danmee.jp/knews/k-pop/thisweek-kprogram1221/"
+      },
+      {
+        "n": 7,
+        "title": "TXT, Stray Kids, ATEEZ, aespa, ILLIT, CORTIS, ENHYPEN, BTS, P1Harmony, And More Sweep Top Spots On Billboard World Albums Chart",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1898796wpp/txt-stray-kids-ateez-aespa-illit-cortis-enhypen-bts-p1harmony-and-more-sweep-top-spots-on-billboard-world-albums-chart"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-23T13:58:32.161Z"
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "2026-12-23-2",
+    "kind": "group",
+    "topic": "SixTONES",
+    "groups": [
+      "SixTONES"
+    ],
+    "region": "jp",
+    "title": "SixTONES、ドラマとバラエティで存在感を発揮",
+    "dek": "SixTONESが新たなドラマ出演と冠番組で注目を集めている。彼らの多彩な活躍が、今後のエンタメ界にどのような影響を与えるのか。",
+    "body_md": "本日、SixTONESのメンバーが日本テレビ系ドラマに6クール連続で出演することが報じられた。2027年1月期のドラマ『カフネ』には髙地優吾が出演し、彼を含むメンバーそれぞれが医師や実業家、脱獄を企てる男など多彩な役柄で演技力を発揮している[2]。また、SixTONESのジェシーと田中樹が初めての冠番組『ジェシー&樹のJ3 ～予測不能ジャーニー～』を持つことが決定し、2027年1月1日に放送される予定である[3]。\n\nSixTONESはデビュー以来、音楽活動だけでなく、俳優業やバラエティ番組でもその存在感を示してきた。彼らは今年、TBSで放送される特別番組『6SixTONES』の最終回を迎え、これまでの活動を振り返る機会を得た[5]。このように、彼らは多方面での活躍を通じて、エンターテインメントの幅を広げている。\n\nSixTONESのメンバーは、それぞれが個性的なキャラクターを持ち、ドラマやバラエティでその魅力を発揮している。特に、ジェシーが演じる脱獄を企てる男や、田中樹が演じる政治団体のリーダーといった役柄は、視聴者に強い印象を与えている[2]。これらの役柄を通じて、彼らの演技力がさらに評価されることは間違いないだろう。\n\nこのような多彩な活動は、SixTONESが単なるアイドルグループに留まらず、俳優やバラエティタレントとしての地位を確立しつつあることを示している。彼らの存在感が、今後のエンタメ界にどのような影響を与えるのか注目されるところである。SixTONESの活躍は、彼らのファンだけでなく、幅広い層に支持される可能性を秘めている。",
+    "sources": [
+      {
+        "n": 2,
+        "title": "SixTONES、日テレ系ドラマに6クール連続出演！6人の“役ショット”を一挙紹介、医師や実業家、脱獄を企てる男など多彩な役柄で魅せる演技力",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000942233/"
+      },
+      {
+        "n": 3,
+        "title": "SixTONES\"J2\"初冠番組『ジェシー&樹のJ3 ～予測不能ジャーニー～』元日放送決定！黒木瞳とおもてなし旅へ",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000943736/"
+      },
+      {
+        "n": 5,
+        "title": "『6SixTONES』最終回のメインゲストは浜田雅功！『九条の大罪』で共演した柳楽優弥とムロツヨシのサプライズ登場に、松村北斗がたじたじ",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000943255/"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-23T13:58:40.330Z"
+  },
+  {
     "date": "2026-12-22",
     "slug": "2026-12-22",
     "kind": "group",
@@ -4770,105 +4852,5 @@
     ],
     "model": "openai:gpt-4o",
     "generated_at": "2026-10-14T12:01:57.037Z"
-  },
-  {
-    "date": "2026-10-14",
-    "slug": "2026-10-14-2",
-    "kind": "group",
-    "topic": "EXO",
-    "groups": [
-      "EXO"
-    ],
-    "region": "kr",
-    "title": "EXOのSehunが過去の広告で炎上",
-    "dek": "EXOのSehunが過去の広告映像で物議を醸している。ネット上で再燃したこの問題の背景と影響を探る。",
-    "body_md": "本日、EXOのメンバーであるSehunが過去に出演した広告映像が再び注目を集め、ネット上で大きな批判を浴びている。この映像は、Sehunが子供とペペロゲームをするシーンを含んでおり、多くのネットユーザーがその行動を「不快」として非難している[1]。この広告は元々公開された当時から物議を醸していたが、再び拡散されたことで再燃した形だ。\n\nEXOは、長年にわたり韓国のポップカルチャーシーンで影響力を持つグループであり、彼らの活動は常に注目されてきた。最近では、EXO-Kの「History」ミュージックビデオがYouTubeで1億回再生を突破し、グループとしての人気を再確認させた[2]。また、メンバーの個々の活動も活発で、例えば、チャンヨルは日本での音楽活動を続けており[3]、Xiuminは家族の結婚式に出席して話題を呼んでいる[5]。\n\n今回のSehunの広告映像に対する批判は、アイドルの行動がどのように受け取られるかという問題を再び浮き彫りにしている。特に、アイドルが子供と共演する際の適切さについての議論は、今後も続くと考えられる。こうした問題は、アイドルのイメージとブランドに直接影響を与えるため、事務所や本人たちがどのように対応するかが注目される。\n\nEXOのような大規模なグループが直面する課題は多岐にわたるが、彼らはこれまでも数々の困難を乗り越えてきた。今回の件も、グループ全体の活動に大きな影響を与えることはないだろうと見るのが自然だ。今後の展開に注目したい。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "EXO Member’s “Disgusting” Actions With Child In Ad Incites Major Fury",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/exo-member-disgusting-actions-child-in-ad-incites-major-fury/"
-      },
-      {
-        "n": 2,
-        "title": "EXO-K’s “History” MV Soars Past 100 Million Views",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1878166wpp/exo-ks-history-mv-soars-past-100-million-views"
-      },
-      {
-        "n": 3,
-        "title": "EXO チャンヨルからRIIZEまで！今週(10/12～) 日本のテレビ K-POP出演情報4選",
-        "source": "Danmee",
-        "url": "https://danmee.jp/knews/k-pop/thisweek-kprogram1012/"
-      },
-      {
-        "n": 5,
-        "title": "EXO’s Xiumin Shocks Next To Bride At Wedding",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/exos-xiumin-spotted-wedding/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-14T12:02:04.018Z"
-  },
-  {
-    "date": "2026-10-13",
-    "slug": "2026-10-13",
-    "kind": "group",
-    "topic": "Snow Man",
-    "groups": [
-      "Snow Man"
-    ],
-    "region": "jp",
-    "title": "Snow Manの多面展開が示すソロとグループの好循環",
-    "dek": "アルバム発売直後もメンバー個々の個性的な活動とグループとしての親しみやすさが同時に発信されている。それぞれの活躍が還元されるSnow Manの現在地を読み解く。",
-    "body_md": "最新アルバムのリリースを経て、Snow Manの個々の活動とグループ内ユニットの双方が際立つ動きを見せている。2026年10月12日には、阿部亮平が櫻井翔やTravis Japanの川島如恵留とともに「＜プーさんタイム＞プロジェクト」のスペシャルアンバサダーとして「森のおはなし会」に登壇した[1]。阿部は「プーさんのことを知れば知るほど、この人選も腑に落ちました」と語り、知性と落ち着きを備えた佇まいでイベントを盛り上げた[1]。さらに同日、Snow Man公式Instagramでは阿部、佐久間大介、向井康二のエプロン姿による「グッタイム」のダンス動画が公開され、最後に向井がふたりを抱きしめる仲睦まじい姿が話題を集めた[2]。また向井は同日放送のTBS系『テレビ×ミセス』に火曜ドラマチームとして出演し、特攻服姿でのゲームや「カリスマックス」を用いた企画でバラエティ適性を発揮している[3]。\n\nこうした動きは、直近の精力的なリリースと個人活動の文脈の上に成り立っている。グループは10月7日に最新アルバム『AMENITY』を発表し、阿部はその収録曲「マドラー」のMVオフショットを海辺の幻想的なカットとともにInstagramで公開していた[6]。佐久間大介も自身が出演する映画『マッチング TRUE LOVE』の大ヒット舞台挨拶に登壇し、役柄を意識した衣装や私服のレザーパンツ姿を披露するなど、作品を背負った表現者としての顔を見せている[7][11]。さらに、バラエティ出演時のスタイルが話題を呼んだ深澤辰哉のように、各メンバーのビジュアルや佇まいそのものが独自のトピックとして受け止められている状況もある[4]。\n\n日韓のポップカルチャーを観察してきた立場から見ると、現在のSnow Manは、個人が獲得した知性派・俳優・バラエティといった独自のパブリックイメージを、グループの音楽活動やSNS発信へスムーズに還元させるシステムを高い水準で完成させていると位置づけられる。個々の現場で見せる専門性の高い顔と、3人組のダンス動画で見せる屈託のない親しみやすさとのギャップは、ファンの熱量を維持するだけでなく、ライト層を取り込むフックとしても極めて機能的であると見るのが自然だろう。\n\n大がかりな作品展開と細やかな日常的発信が途切れることなく連動している点に、グループが持つ持続的な求心力の強さが表れている。個々の特性を生かした外部での挑戦がグループの幹をより太く育てるという好循環は、今後の活動においても確かな推進力となっていくに違いない。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "【レポート】櫻井翔とSnow Man阿部亮平、Travis Japan川島如恵留の「“なんにもしない”をする」とは!?＜プーさんタイム＞を語り合う",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/report/0000898090/"
-      },
-      {
-        "n": 2,
-        "title": "向井康二が阿部亮平と佐久間大介をギュッと抱きしめる！「距離感バグ」「康二くんのぎゅーーが最高」「かわいいの大渋滞」「この組み合わせは反則」「あいがとうトリオだ！」",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000897821/"
-      },
-      {
-        "n": 3,
-        "title": "Snow Man向井康二と上白石萌音がヤンキー姿で“ビビったら負け！”の根性試し！『テレビ×ミセス』でミセスと真剣勝負",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000897807/"
-      },
-      {
-        "n": 4,
-        "title": "Snow Man深澤辰哉の高身長に注目！「こんなに背が高かった？」「脚長すぎる」長身際立つショットを厳選",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000895016/"
-      },
-      {
-        "n": 6,
-        "title": "阿部亮平「おまたせ」幻想的な麗しショット解禁！輝く波をバックに見せる凛とした表情に「波も阿部ちゃんに味方してる」「儚くて美しくてかわいい」",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000897561/"
-      },
-      {
-        "n": 7,
-        "title": "佐久間大介がタートルネックとロングコートのモノトーンコーデを披露！ベンチに腰掛ける姿に「待ち合わせ場所で待ってる彼氏すぎる」「私服姿とのギャップで風邪ひく」と反響",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000897525/"
-      },
-      {
-        "n": 11,
-        "title": "佐久間大介「コンテンポラリーダンスはめちゃくちゃ興味があった」土屋太鳳らとMVでダンス披露",
-        "source": "日刊スポーツ 芸能",
-        "url": "https://www.nikkansports.com/entertainment/news/202610100001631.html"
-      }
-    ],
-    "model": "gemini-flash-latest",
-    "generated_at": "2026-10-12T15:39:38.880Z"
   }
 ]
