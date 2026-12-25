@@ -1,5 +1,99 @@
 [
   {
+    "date": "2026-12-25",
+    "slug": "2026-12-25",
+    "kind": "group",
+    "topic": "Snow Man",
+    "groups": [
+      "Snow Man"
+    ],
+    "region": "jp",
+    "title": "Snow Manのクリスマス活動とその意義",
+    "dek": "Snow Manがクリスマスに多彩な活動を展開し、ファンを魅了している。彼らの活動は、ファンとの絆を深める重要な機会となっている。",
+    "body_md": "本日、Snow Manのメンバーたちはそれぞれの活動を通じてクリスマスを彩った。阿部亮平は『ZIP!』の放送後にクリスマス仕様の衣装でファンを喜ばせ[1]、佐久間大介は愛猫との微笑ましい写真を公開してファンの心を和ませた[2]。また、深澤辰哉と岩本照は私服のシンクロコーデでファンを驚かせた[3]。目黒蓮はFENDIのマフラーを巻いた私服ショットを公開し、ファッションセンスを披露した[4]。\n\nこれらの活動は、Snow Manの多様な魅力を示すものである。今年は特に、サブスクリプションサービスの解禁や『THE FIRST TAKE』への出演など、デジタル領域への進出が進んだ年であった[7]。このような新しい試みは、ファン層の拡大と既存ファンとの接点を増やすための重要なステップであると位置づけられる。\n\n一方で、Snow Manは従来のCDセールスでも強さを発揮している。最新アルバム『AMENITY』は年間ランキングで1位を獲得し、映像作品も高い評価を得ている[11]。このような結果は、彼らの音楽が多くの人々に支持されていることを示しており、デジタルとフィジカルの両方での成功が彼らの強みであると見るのが自然だろう。\n\nクリスマスの活動を通じて、Snow Manはファンとの絆をさらに深めることができた。彼らの活動は、単にエンターテインメントを提供するだけでなく、ファンとのコミュニケーションを強化する重要な機会である。これからも彼らの活動がどのように進化していくのか、期待が高まる。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "阿部亮平がSnow Manライブ前出演の『ZIP!』オフショット公開！ローブ姿でふわふわと箒にまたがりトナカイカチューシャ姿でニッコリ「クリスマス仕様のスーツかわいい」「朝から幸せ」「ツリーよりも華やか」",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000946049/"
+      },
+      {
+        "n": 2,
+        "title": "佐久間大介の胸元に愛猫が前足をのせてぴったり密着！「おててでムギュッてしてるのかわいすぎる」佐久間のほんのり微笑む口元＆語りかける甘い声にも「唇の色と口の造形が美」「激メロボイス」と反響",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000946029/"
+      },
+      {
+        "n": 3,
+        "title": "深澤辰哉＆岩本照が“ほぼ一緒”な私服を披露！ポーズまでシンクロしたSnow Man東京ドーム公演の舞台裏ショットに「さすがシンメ」「合わせてきたの？」「クリスマスに盛大ないわふか」とファン歓喜",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000945822/"
+      },
+      {
+        "n": 4,
+        "title": "目黒蓮のFENDIマフラーぐるぐる巻き＆私服の上下デニムコーデに大反響！「めめサンタからの貴重な私服ショット」「めめの笑顔がクリスマスプレゼント」「ライブ終わりとは思えないビジュのよさ」",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000945726/"
+      },
+      {
+        "n": 7,
+        "title": "Snow Manが2026年に示した“二つの強さ” サブスク／映像コンテンツで広がる接点、ミリオンを続けるCDセールス",
+        "source": "Real Sound 音楽",
+        "url": "https://realsound.jp/2026/12/post-2622171.html"
+      },
+      {
+        "n": 11,
+        "title": "『第59回 オリコン年間ランキング』作品別売上数部門10部門発表、最多年間1位はSnow Man 米津玄師、M!LKらコメントも",
+        "source": "Real Sound 音楽",
+        "url": "https://realsound.jp/2026/12/post-2624331.html"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-25T13:58:55.933Z"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "2026-12-25-2",
+    "kind": "group",
+    "topic": "BLACKPINK",
+    "groups": [
+      "BLACKPINK"
+    ],
+    "region": "kr",
+    "title": "BLACKPINKのJisoo、SBS歌謡大祭典での存在感",
+    "dek": "BLACKPINKのJisooがSBS歌謡大祭典で注目を集める。彼女の活躍が示す意味とは何か。",
+    "body_md": "本日、2026年のSBS歌謡大祭典の第2日目が韓国のKINTEXで開催された。このイベントは、BLACKPINKのJisooがTWSのShinyuとBOYNEXTDOORのWoonhakと共に司会を務めたことでも話題を呼んだ[1][3]。Jisooは、長い黒のイブニングドレスをまとい、その美しさでメディアと観客の注目を一身に集めた[2]。彼女の登場は「国民のプリンセスが帰還した」とまで称され、韓国メディアは彼女の魅力を称賛する見出しを次々と打ち出した[2]。\n\nJisooの存在感は、BLACKPINKのメンバーとしての彼女の地位を再確認させるものである。彼女は、先日発表した初のフルアルバム「blur」のリリースを控えており、このイベントはそのプロモーションとしても重要な機会であった[5]。BLACKPINKは、メンバーそれぞれがソロ活動を展開しており、特にJisooのソロデビューはファンにとって待望のものである。彼女のアルバムは来年の4月にリリース予定であり、今回のステージはその期待を高めるものとなった[5]。\n\nコラムニストとしての見立てでは、Jisooの今回の活躍は、彼女が単なるアイドルを超えて、エンターテインメント界での多面的な才能を示すものであると位置づけられる。司会としての役割を果たしつつ、ファッションアイコンとしての地位も確立している彼女は、BLACKPINKのブランド価値をさらに高める存在であると言えるだろう。加えて、彼女のソロ活動がBLACKPINK全体の活動にどのような影響を与えるのかも注目される。\n\n結びとして、Jisooの今回のステージは、彼女の個人としての魅力とプロフェッショナリズムを再確認する機会となった。彼女のこれからの活動が、BLACKPINKというグループ全体にどのように寄与していくのか、ファンのみならず業界全体が注目している。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "Watch: Performances From 2026 SBS Gayo Daejeon – Day 2",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1900481wpp/watch-performances-from-2026-sbs-gayo-daejeon-day-2"
+      },
+      {
+        "n": 2,
+        "title": "BLACKPINK’s Jisoo Steals the Spotlight at Christmas Red Carpet: Sexy Black Gown Shows Off Her Long Legs, Stunning Even in Unedited Photos",
+        "source": "KBIZoom",
+        "url": "https://kbizoom.com/jisoo-sbs-gayo-daejeon-2026-christmas-red-carpet-black-gown/"
+      },
+      {
+        "n": 3,
+        "title": "Stars Celebrate Christmas On The Red Carpet At 2026 SBS Gayo Daejeon – Day 2",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1900423wpp/stars-celebrate-christmas-on-the-red-carpet-at-2026-sbs-gayo-daejeon-day-2"
+      },
+      {
+        "n": 5,
+        "title": "BLACKPINK’s Jisoo Drops Teaser For First Studio Album “blur”",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1900321wpp/blackpinks-jisoo-drops-teaser-for-first-studio-album-blur"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-25T13:59:05.009Z"
+  },
+  {
     "date": "2026-12-24",
     "slug": "2026-12-24",
     "kind": "group",
@@ -4770,75 +4864,5 @@
     ],
     "model": "openai:gpt-4o",
     "generated_at": "2026-10-16T11:32:34.911Z"
-  },
-  {
-    "date": "2026-10-16",
-    "slug": "2026-10-16-2",
-    "kind": "group",
-    "topic": "tripleS",
-    "groups": [
-      "tripleS"
-    ],
-    "region": "jp",
-    "title": "tripleS、Jiwooの負傷と新曲「Andless」",
-    "dek": "tripleSのJiwooが足首の負傷により活動を制限することが発表された。同時に、24人のフルメンバーで新曲「Andless」をリリースした。",
-    "body_md": "本日、韓国の人気ガールズグループtripleSのメンバーであるJiwooが、足首の軽い負傷により今後の活動で動きを制限することが発表された。所属事務所のMODHAUSは、Jiwooが今後の台北でのコンサートにおいて振り付けを控えることを公式に発表した[1]。このニュースはファンにとって驚きであり、彼女の回復を願う声が多く寄せられている。\n\n一方で、tripleSは本日新曲「Andless」をリリースした。この楽曲は、10月10日と11日にソウルで行われた『2026 tripleS World Tour ANDLESS in Seoul』で初披露されたものであり、24人のフルメンバーが持つエネルギーと可能性を音楽で表現している[2]。この新曲は「<LOVE&POP>シリーズ」の第2弾として位置づけられ、グループのさらなる進化を示すものとされている。\n\ntripleSは今年、24人の完全体として韓国で『ASSEMBLE26 ＜LOVE＆POP＞ pt.1』をリリースし、その世界観を広げる形で活動を続けている[4]。この流れの中でリリースされた「Andless」は、彼女たちの音楽的な成長と多様性を示す重要な作品であると見るのが自然だろう。特に、フルメンバーでの活動が続く中で、それぞれのメンバーがどのように個性を発揮し、グループ全体としてのシナジーを生み出していくかが注目される。\n\n今後の活動として、tripleSは10月31日に東京で『2026 tripleS World Tour ＜ANDLESS＞ in Tokyo』を開催する予定である[2]。この公演では、新曲「Andless」がどのように日本のファンに受け入れられるかが注目される。Jiwooの負傷によるパフォーマンスの制限がある中で、他のメンバーがどのようにその穴を埋めるのか、またグループ全体としてどのようなステージを見せるのかが期待される。\n\ntripleSの活動は、個々のメンバーの成長とグループ全体の進化を同時に追求するものであり、今後もその動向から目が離せない。彼女たちの音楽とパフォーマンスがどのように進化していくのか、ファンと共に見守りたい。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "tripleS’s Jiwoo To Limit Movements During Upcoming Schedules Due To Ankle Injury",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1879037wpp/tripless-jiwoo-to-limit-movements-during-upcoming-schedules-due-to-ankle-injury"
-      },
-      {
-        "n": 2,
-        "title": "tripleS、ニューシングル「Andless」リリース 24人フルメンバーのエネルギーと可能性を表現",
-        "source": "Real Sound 音楽",
-        "url": "https://realsound.jp/2026/10/post-2555615.html"
-      },
-      {
-        "n": 4,
-        "title": "tripleS日本オリジナルアルバムプロジェクト第三章となるtripleS neptune「Welcome to Heaven」が配信スタート",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000891019/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-16T11:32:39.805Z"
-  },
-  {
-    "date": "2026-10-15",
-    "slug": "2026-10-15",
-    "kind": "group",
-    "topic": "LE SSERAFIM",
-    "groups": [
-      "LE SSERAFIM"
-    ],
-    "region": "jp",
-    "title": "LE SSERAFIMサクラのNY散策が話題に",
-    "dek": "LE SSERAFIMのサクラがニューヨークでの私服ショットを公開し、ファンの注目を集めている。彼女の自然体な姿が多くの支持を得ている。",
-    "body_md": "LE SSERAFIMのサクラが、ニューヨークのソーホー地区での街歩きを楽しむ様子を自身のInstagramで公開し、ファンの注目を集めている[1]。彼女は秋らしいくすみブラウンのオーバーサイズパーカーと黒のショートパンツを合わせたリラックス感のあるコーディネートを披露し、さらにアメリカの人気キャラクター「Care Bears（ケアベア）」のぬいぐるみキーリングをバッグに付けるなど、遊び心も見せた[1]。この投稿には「可愛すぎっ」「自然体で素敵」といった多くのコメントが寄せられており、サクラの自然体な魅力が多くのファンに支持されていることがわかる。\n\nこの動きは、LE SSERAFIMが現在行っているアメリカツアーの一環としてのものであり、彼女たちは各都市でユニークな記念ショットを撮影するなど、ファンとの交流を深めている[7]。また、LE SSERAFIMはRakuten Vikiの新しいブランドキャンペーン「Pass It On」にも出演しており、アジアのエンターテインメントを世界に広める役割を果たしている[2]。これらの活動は、彼女たちが単なる音楽グループに留まらず、グローバルなカルチャーアイコンとしての地位を確立しつつあることを示している。\n\n筆者の見立てとして、サクラの自然体な姿勢やファッションセンスが、彼女の個性を際立たせ、ファンとの距離を縮める要因となっていると考えられる。特に、彼女のInstagramでの投稿は、ファンにとって彼女のプライベートな一面を垣間見る貴重な機会であり、親近感を抱かせる要素となっている。このようなSNSを通じたファンとの交流は、現代のアイドルにとって重要な戦略であり、LE SSERAFIMがその点で成功していることが伺える。\n\n結びとして、LE SSERAFIMのサクラの活動は、彼女たちがどのようにしてグローバルなファンベースを築いているのかを示す一例である。彼女たちの活動は、音楽だけでなく、ファッションやカルチャーといった多様な側面からファンを魅了し続けている。今後も彼女たちの動向に注目していきたい。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "LE SSERAFIMサクラが前髪ありボブの秋コーデでNY散策！ブラウンのパーカー×黒いショートパンツに「可愛すぎっ」の声",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000899840/"
-      },
-      {
-        "n": 2,
-        "title": "Watch: LE SSERAFIM Headlines Viki’s “Pass It On” Brand Campaign",
-        "source": "Soompi",
-        "url": "https://www.soompi.com/article/1878074wpp/watch-le-sserafim-headlines-vikis-pass-it-on-brand-campaign"
-      },
-      {
-        "n": 7,
-        "title": "LE SSERAFIM、米国ツアーで撮影したユニークな記念ショットが話題に！都市名のアルファベットを全身で表現",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000894865/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-15T11:38:49.278Z"
   }
 ]
