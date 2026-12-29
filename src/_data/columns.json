@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-30",
+    "slug": "2026-12-30",
+    "kind": "group",
+    "topic": "SixTONES",
+    "groups": [
+      "SixTONES"
+    ],
+    "region": "jp",
+    "title": "SixTONESが新たな挑戦を迎える2027年",
+    "dek": "SixTONESの冠番組『6SixTONES』が2027年も続行されることが決定した。新たな挑戦として、彼らは“お祝いする側”に回ることになる。",
+    "body_md": "SixTONESのTBS初冠番組『6SixTONES』が、好評につき2027年も放送されることが決定した。この番組は、SixTONESのデビュー6周年を記念して2026年に全6回放送された大型特別番組である[1]。これまでの放送では、SixTONESが豪華芸能人や番組から様々な“お祝いプラン”で祝われる形式だったが、2027年は彼らが“お祝いする側”として日本全国を巡ることになる[1]。この新たな挑戦は、彼らの活動の幅を広げる大きなステップとなるだろう。\n\nSixTONESは、これまでに様々なメディアで活躍してきた。特に『6SixTONES』では、浜田雅功を迎えた最終回でのサプライズ企画が話題を呼んだ[2]。また、メンバーの田中樹は「自分たちもちょっとは大きくなれたのかな」と、番組を通じての成長を感じている様子をコメントしている[2]。このような経験が、彼らの次なるステージへの準備となっている。\n\n2027年の新たな挑戦として、SixTONESが“お祝いする側”に回ることは、彼らの成長を示すものと位置づけられる。これまでの経験を活かし、日本全国に笑顔を届ける彼らの姿は、ファンにとっても大きな楽しみとなるだろう。また、メンバーそれぞれの個性がどのように発揮されるのかも注目される。\n\nこのように、SixTONESは今後も多方面での活躍が期待される。彼らの新たな挑戦が、どのような形で視聴者に感動を与えるのか、2027年の活動に大いに期待したい。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "『6SixTONES』2027年も放送決定！今度はSixTONESが“お祝いする側”となって日本全国に恩返し",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000948800/"
+      },
+      {
+        "n": 2,
+        "title": "『6SixTONES』最終回メンバーコメントリレー第6弾は田中樹！「自分たちもちょっとは大きくなれたのかな」",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000948506/"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-29T15:10:27.717Z"
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "2026-12-30-2",
+    "kind": "group",
+    "topic": "CORTIS",
+    "groups": [
+      "CORTIS"
+    ],
+    "region": "kr",
+    "title": "CORTISの国際的成功とその背後にある挑戦",
+    "dek": "CORTISが特別国際音楽賞を受賞し、国際的な成功を収めている。彼らの活動の背景には、様々な挑戦が存在する。",
+    "body_md": "本日、CORTISが『第68回 輝く！日本レコード大賞』で特別国際音楽賞を受賞したことが発表された[1]。この受賞は、彼らの国際的な成功を象徴するものであり、特に「REDRED」や「GREENGREEN」といった楽曲が世界中で高く評価されていることを示している[3][7]。特に「REDRED」は、YouTubeで1億回再生を達成し、彼らのミュージックビデオの中で最速の記録となった[5]。 \n\nCORTISの成功の背景には、音楽的な革新とともに、彼らが直面している様々な挑戦がある。最近では、メンバーのSeonghyeonが膝を負傷し、年末の活動に支障をきたす可能性があると発表された[8]。このような状況下でも、彼らは活動を続け、音楽シーンでの地位を確立している。さらに、HYBEはCORTISを含むアーティストの権利を守るために、悪質な行為に対する法的措置を講じている[2]。 \n\nこれらの事実から、CORTISの成功は単なる偶然ではなく、彼らの音楽的才能とそれを支える体制の結果であると位置づけられる。特に、彼らの楽曲がBillboardのWorld Albums Chartで上位を占めていることは、国際的な市場での競争力を示している[3]。また、彼らの音楽が多様なリスナーに受け入れられていることは、K-POPが持つ国際的な影響力を再確認させるものだ。 \n\n結びとして、CORTISの今後の活動に注目が集まるのは間違いない。彼らが直面する困難を乗り越えつつ、どのようにしてさらなる高みを目指すのか、その動向を見守りたい。特に、Seonghyeonの回復とともに、彼らがどのようにしてグループとしての一体感を維持し、さらなる成長を遂げるのかが鍵となるだろう。",
+    "sources": [
+      {
+        "n": 1,
+        "title": "『第68回 輝く！日本レコード大賞』各賞を受賞したAyumu Imazu、アイナ・ジ・エンド、CUTIE STREET、Number_i、CORTISからコメントが到着",
+        "source": "The First Times",
+        "url": "https://www.thefirsttimes.jp/news/0000948418/"
+      },
+      {
+        "n": 2,
+        "title": "HYBE Shares Updates On Legal Action For Malicious Acts Against Their Artists",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1900800wpp/hybe-shares-updates-on-legal-action-for-malicious-acts-against-their-artists-2"
+      },
+      {
+        "n": 3,
+        "title": "Stray Kids, CORTIS, TXT, ATEEZ, ILLIT, ENHYPEN, P1Harmony, NewJeans, And More Sweep Top Spots On Billboard World Albums Chart",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1900685wpp/stray-kids-cortis-txt-ateez-illit-enhypen-p1harmony-newjeans-and-more-sweep-top-spots-on-billboard-world-albums-chart"
+      },
+      {
+        "n": 5,
+        "title": "CORTIS’s “REDRED” Becomes Their Fastest MV To Hit 100 Million Views",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1900304wpp/cortiss-redred-becomes-their-fastest-mv-to-hit-100-million-views"
+      },
+      {
+        "n": 7,
+        "title": "CORTIS’s “GREENGREEN” Re-Enters Billboard 200 7 Months After Release",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1899501wpp/cortiss-greengreen-re-enters-billboard-200-7-months-after-release"
+      },
+      {
+        "n": 8,
+        "title": "CORTIS’ Seonghyeon Injures Knee + To Adjust Participation In Year-End Activities",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1899373wpp/cortis-seonghyeon-injures-knee-to-adjust-participation-in-year-end-activities"
+      }
+    ],
+    "model": "openai:gpt-4o",
+    "generated_at": "2026-12-29T15:10:32.603Z"
+  },
+  {
     "date": "2026-12-29",
     "slug": "2026-12-29",
     "kind": "group",
@@ -4824,69 +4906,5 @@
     ],
     "model": "openai:gpt-4o",
     "generated_at": "2026-10-20T11:47:12.588Z"
-  },
-  {
-    "date": "2026-10-20",
-    "slug": "2026-10-20-2",
-    "kind": "group",
-    "topic": "TOMORROW X TOGETHER",
-    "groups": [
-      "TOMORROW X TOGETHER"
-    ],
-    "region": "jp",
-    "title": "TXTの新作とスビンを巡る騒動の背景",
-    "dek": "TOMORROW X TOGETHERが新アルバム『PERFECT STORM』のトレーラーを公開した。同時に、メンバーのスビンを巡る騒動も注目を集めている。",
-    "body_md": "TOMORROW X TOGETHERが、9thミニアルバム『PERFECT STORM』のトレーラー映像を公開した。この作品は、Z世代の「青春痛」をテーマに、現実の重みと向き合う若者たちの心情を描くものである[1]。トレーラーでは、メンバーがそれぞれの方法で嵐に立ち向かう様子が感覚的に描かれており、視覚的にも音楽的にも没入感を高める仕上がりとなっている[1]。 \n\n一方で、メンバーのスビンを巡る騒動が注目を集めている。中国のSNSで、スビンがゲイデーティングアプリを使用しているという噂が広まり、彼の画像とされるものが拡散された。これらの画像はAIによるディープフェイクであるとファンは主張しており、HYBEに対して公式声明を求める声が高まっている[2]。ファンは組織的にメールを送り、会社に圧力をかける動きを見せている[2]。 \n\nこれまでTOMORROW X TOGETHERは、成長物語をテーマにしたアルバムを通じて、同世代の共感を集めてきた[1]。今回の『PERFECT STORM』もその延長線上にあり、より現実的なテーマに挑戦している。スビンを巡る騒動は、彼らのイメージに影響を与える可能性があるが、ファンの強い支持がある限り、乗り越える力があると見るのが自然だろう。 \n\n結びとして、TOMORROW X TOGETHERの新作とスビンを巡る騒動は、彼らが直面する現実の一部である。音楽活動を通じて、彼らがどのようにこの状況を乗り越えていくのか注目される。ファンの支持を受け、彼らが創り出す音楽がどのように進化していくのか、今後も目が離せない。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "TOMORROW X TOGETHER、“Z世代の青春痛”を描く『PERFECT STORM』トレーラー映像公開",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/news/0000902990/"
-      },
-      {
-        "n": 2,
-        "title": "Fans Demand HYBE Take Action Over TXT Soobin’s Alleged Explicit Gay Deepfakes",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/fans-demand-hybe-take-action-txt-soobins-gay-deep-fake-allegations/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-20T11:47:18.832Z"
-  },
-  {
-    "date": "2026-10-19",
-    "slug": "2026-10-19",
-    "kind": "group",
-    "topic": "ILLIT",
-    "groups": [
-      "ILLIT"
-    ],
-    "region": "kr",
-    "title": "ILLIT、韓国でのアンコール公演とその波紋",
-    "dek": "ILLITが韓国・仁川でアンコール公演を開催。新曲披露やメンバーの絆が話題となる一方、観客数や衣装に関する議論も浮上している。",
-    "body_md": "ILLITが10月17日と18日に韓国・仁川で『PRESS START♡』のアンコール公演を開催した。この公演では、5thミニアルバム『BREAK EVEN』のタイトル曲「You’re Under Arrest」が初披露され、観客を魅了した。特に、ホイッスルを使ったパフォーマンスが印象的で、ファンも一緒にダンスやホイッスルを楽しんでいた[1]。また、休養中のメンバーMOKAが客席から参加し、グループの絆を感じさせた[1]。  \n\nしかし、この公演には別の側面もあった。ネット上では、会場の一部に空席が目立つ写真が出回り、ILLITの人気や集客力に疑問を投げかける声が上がった[2]。さらに、新曲のコンセプトである警察風の衣装が性的に過度であると批判され、HYBEが非難を浴びている[3]。  \n\nこれらの出来事は、ILLITの現在の立ち位置を考える上で重要だ。彼らはHYBEという大手事務所に所属しているが、国内外での人気に温度差があるように見える。このギャップは、彼らの戦略やファンダムの形成において、さらなる工夫が必要であることを示唆していると言えるだろう。また、衣装に関する議論は、K-POP業界全体におけるコンセプトの選択とその社会的影響について再考を促す契機となるかもしれない。  \n\nILLITは今後、10月23日と25日に「You’re Under Arrest」のMVティザーを公開し、26日には新譜の全曲音源とMV本編をリリースする予定だ[1]。このリリースが彼らの人気をどう変えるか、注目が集まる。",
-    "sources": [
-      {
-        "n": 1,
-        "title": "【ライブレポート】ILLIT、韓国・仁川で『PRESS START♡』アンコール公演を開催！会場には、休養中のメンバーMOKAの姿も。「ILLITはいつでも5人」",
-        "source": "The First Times",
-        "url": "https://www.thefirsttimes.jp/report/0000902119/"
-      },
-      {
-        "n": 2,
-        "title": "ILLIT’s “Completely Empty” Concert Sparks Buzz Online",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/illits-completely-empty-concert-sparks-buzz-online/"
-      },
-      {
-        "n": 3,
-        "title": "ILLIT’s Comeback Accused Of Sexualizing Uniforms",
-        "source": "Koreaboo",
-        "url": "https://www.koreaboo.com/news/illit-accused-sexualizing-police-uniforms/"
-      }
-    ],
-    "model": "openai:gpt-4o",
-    "generated_at": "2026-10-19T13:30:16.026Z"
   }
 ]
